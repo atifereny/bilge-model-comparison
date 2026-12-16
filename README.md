@@ -12,7 +12,7 @@ Bunlara ek olarak aynı sette 14 embedding modeli daha ölçüldü (toplam 17 si
 
 ## Özet
 
-- **Veri:** 8 mevzuat metninden 326 madde (441 parça), 158 sentetik halk dili sorgu. Korpus, PDF sayfa görselleriyle iki turda doğrulandı; bu doğrulama kendi kontrolümün kaçırdığı 8 gerçek çıkarım hatasını buldu.
+- **Veri:** 8 mevzuat metninden 326 madde (441 parça), 158 sentetik halk dili sorgu. Korpus, PDF sayfa görselleriyle iki turda doğrulandı; bu doğrulama kendi kontrolümün kaçırdığı 7 gerçek çıkarım hatasını buldu (düzeltildi); bir sekizinci bulgu (PDF fontundan gelen `¨` karakteri) kaynağa sadık bırakıldı.
 - **Embedding, BM25'ten belirgin iyi:** Recall@1 (sıkı gold / esnek gold) BM25 0.272 / 0.323, BGE-M3 0.449 / 0.538, Bilge-embedding-1B 0.392 / 0.430. İkisi de BM25'ten anlamlı iyi.
 - **Kesin bir "birinci" yok:** 17 sistemden hiçbiri BGE-M3'ü Recall@1'de anlamlı biçimde geçmedi. En yüksek nokta tahminleri F2LLM-v2-4B (0.506), Jina-v3 (0.494), Jina-v5-nano ve Qwen3-Embedding-4B (0.475); hepsi BGE-M3 ile istatistiksel olarak ayırt edilemiyor.
 - **Bilge** 17 sistemin 9.'su (esnek goldda 11.'si): BM25'ten belirgin iyi, BGE-M3'e sıkı gold Recall@1'de yakın (fark belirsiz); esnek goldda fark biraz açılıyor (0.430 / 0.538). Recall@5'te BGE-M3'ün gerisinde ama çoklu karşılaştırma düzeltmesinden sonra bu fark anlamlı değil.
@@ -27,7 +27,7 @@ Bunlara ek olarak aynı sette 14 embedding modeli daha ölçüldü (toplam 17 si
 
 **Korpus.** mevzuat.gov.tr'den, 2026-12-11'de çekilen birleştirilmiş metinler: 6502 (Tüketicinin Korunması), 6563 (Elektronik Ticaret), 6098 TBK'nın ilgili maddeleri (112-126 ve 207-281), Mesafeli Sözleşmeler, Garanti Belgesi, Satış Sonrası Hizmetler, Yenilenmiş Ürünler ve Ticari Reklam yönetmelikleri. Madde madde bölündü; 1500 karakterden uzun maddeler fıkra gruplarına ayrıldı. Mülga ve iptal edilmiş fıkralar çıkarıldı.
 
-**Korpus doğrulaması.** Üretilen korpus, PDF sayfa görselleriyle bir görsel-dil modeli (Gemini 4 Neon High, Antigravity CLI ile) kullanılarak 441 chunk'ın tamamında iki turda karşılaştırıldı; bu süreçte 8 gerçek çıkarım hatası bulunup düzeltildi (son satırın silinmesi, numaralı liste öğesinin başlık sanılması, dipnot metni sızması, PDF'teki alışılmadık boşluk karakteri, boş kalan mülga etiketleri). Bu hataların hiçbirini, çıktıyı kendi ara çıktısıyla karşılaştıran kelime sayımı kontrolüm yakalamamıştı. Bkz. `verify_corpus.py`, `verify_invariants.py`.
+**Korpus doğrulaması.** Üretilen korpus, PDF sayfa görselleriyle bir görsel-dil modeli (Gemini 4 Neon High, Antigravity CLI ile) kullanılarak 441 chunk'ın tamamında iki turda karşılaştırıldı; bu süreçte 8 chunk işaretlendi: 7'si gerçek çıkarım hatasıydı ve düzeltildi (2 chunk'ta son satırın silinmesi, 1'de madde sonundaki 11. bendin eksik kalması, 1'de dipnot metni sızması, 1'de iki maddenin birleşmesi, 2'de mülga fıkra/bent etiketinin boş kalması). Sekizincisi kaynak PDF'in ₺ yerine `¨` göstermesiydi; bu çıkarım hatası değil kaynak fontu sorunu olduğu için kaynağa sadık bırakıldı. İlk turda 5, ikinci turda 3 chunk işaretlendi. Bu hataların hiçbirini, çıktıyı kendi ara çıktısıyla karşılaştıran kelime sayımı kontrolüm yakalamamıştı. Bkz. `verify_corpus.py`, `verify_invariants.py`.
 
 **Sorgular.** 158 sentetik halk dili sorgu: 79'unu Claude, 79'unu Gemini yazdı; Gemini korpusu ve diğer sorguları görmeden, yalnız konu dağılımı ve üslup yönergesiyle yazdı. Hukuki terim ve madde numarası kullanmaları yasaktı. **Hiçbiri gerçek kullanıcı sorusu değildir.**
 

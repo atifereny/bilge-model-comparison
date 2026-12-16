@@ -1,0 +1,30 @@
+{
+ "alanlar": "(recall@1, recall@5, mrr), siki gold, 158 sorgu",
+ "sonuclar": {
+  "bilge_resmi_onek": [
+   0.392,
+   0.633,
+   0.512
+  ],
+  "bilge_onek_yok": [
+   0.354,
+   0.646,
+   0.488
+  ],
+  "bilge_sorgu_onekli_belge_duz": [
+   0.38,
+   0.62,
+   0.501
+  ],
+  "bilge_sts_oneki_iki_taraf": [
+   0.19,
+   0.437,
+   0.319
+  ],
+  "bge_m3_dogrulama": [
+   0.449,
+   0.722,
+   0.567
+  ]
+ }
+}

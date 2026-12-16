@@ -1,0 +1,20 @@
+models/
+.venv/
+__pycache__/
+*.pyc
+data/cache/
+review/
+review_*/
+queries/label/
+queries/check/
+queries/audit/
+queries/neon_gen/
+results/emb_*.npy
+data/raw/
+tools_*.py
+make_review.py
+smoke_test.py
+demo/probe.py
+demo/client_test.py
+# hukukcu dogrulama: anahtar ve cevaplar yayinlanmaz (karar kullanicida)
+validation/

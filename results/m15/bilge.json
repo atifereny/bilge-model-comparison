@@ -1,0 +1,50 @@
+{
+ "key": "bilge",
+ "bolunen_parca_sayisi": 9,
+ "strict_once": {
+  "recall@1": 0.3924050632911392,
+  "recall@5": 0.6329113924050633,
+  "recall@10": 0.7721518987341772,
+  "mrr": 0.5118869997659011
+ },
+ "strict_sonra": {
+  "recall@1": 0.4050632911392405,
+  "recall@5": 0.6708860759493671,
+  "recall@10": 0.7848101265822784,
+  "mrr": 0.5320804262253401
+ },
+ "m15_sorgulari": {
+  "c024": {
+   "once": 10,
+   "sonra": 1
+  },
+  "c026": {
+   "once": 26,
+   "sonra": 2
+  },
+  "c027": {
+   "once": 89,
+   "sonra": 11
+  },
+  "c029": {
+   "once": 6,
+   "sonra": 1
+  },
+  "n023": {
+   "once": 7,
+   "sonra": 1
+  },
+  "n028": {
+   "once": 33,
+   "sonra": 2
+  },
+  "n029": {
+   "once": 27,
+   "sonra": 3
+  }
+ },
+ "diger_sorgu_degisimi": {
+  "bozuldi": 1,
+  "duzeldi": 0
+ }
+}

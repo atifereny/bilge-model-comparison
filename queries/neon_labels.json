@@ -1,0 +1,1411 @@
+{
+ "n038": {
+  "primary": "6502-m47",
+  "also": [
+   "6502-m47/a"
+  ],
+  "confidence": "yuksek",
+  "rationale": "İş yeri dışında kurulan sözleşmelerde tüketiciye 14 gün koşulsuz cayma hakkı tanınır."
+ },
+ "c032": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m12",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m12/a",
+   "6502-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "İade edilen malın bedeli taşıyıcıya teslimden itibaren 14 gün içinde iade edilmelidir."
+ },
+ "c037": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m19",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m5",
+   "6502-m4",
+   "6563-m4"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Esas bedel dışındaki ilave ödemeler için tüketicinin ayrıca açık onayı zorunludur."
+ },
+ "c002": {
+  "primary": "garanti-belgesi-yonetmeligi-m11",
+  "also": [
+   "6502-m10",
+   "6502-m11",
+   "garanti-belgesi-yonetmeligi-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Kullanım hatası raporu zorunludur; tüketici bilirkişi tespiti için hakem heyetine veya mahkemeye başvurabilir."
+ },
+ "c001": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m10",
+   "6502-m9",
+   "6502-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda tüketici seçimlik haklarını doğrudan satıcıya yöneltebilir; satıcı talebi yerine getirmelidir."
+ },
+ "n040": {
+  "primary": "6502-m51",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Paket turun esaslı unsuru değişirse tüketici sözleşmeden dönüp tüm bedeli kesintisiz geri alabilir."
+ },
+ "c011": {
+  "primary": "satis-sonrasi-hizmetler-yonetmeligi-m11",
+  "also": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Servis istasyonları yapılan işlemleri içeren servis fişini düzenleyip tüketiciye vermek zorundadır."
+ },
+ "c014": {
+  "primary": "6502-m12",
+  "also": [
+   "6502-m11",
+   "6502-m10",
+   "6502-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "İkinci el tüketici satışlarında satıcının ayıplı maldan sorumluluğu en az bir yıldır."
+ },
+ "c029": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m8",
+   "mesafeli-sozlesmeler-yonetmeligi-m15",
+   "6502-m15"
+  ],
+  "confidence": "orta",
+  "rationale": "Yemekte cayma istisnası olsa da geç ve soğuk teslim ayıplı ifadır; dönme hakkı doğar."
+ },
+ "n027": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m16",
+  "also": [
+   "6502-m48",
+   "mesafeli-sozlesmeler-yonetmeligi-m12/a"
+  ],
+  "confidence": "yuksek",
+  "rationale": "30 günde teslim edilmezse sözleşme feshedilir; tüm ödemeler 14 günde kanuni faiziyle iade edilir."
+ },
+ "n016": {
+  "primary": "garanti-belgesi-yonetmeligi-m9",
+  "also": [
+   "6502-m56",
+   "6502-m11",
+   "satis-sonrasi-hizmetler-yonetmeligi-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Azami tamir süresi aşılırsa tüketici malın ayıpsız misli ile değiştirilmesini talep edebilir."
+ },
+ "n010": {
+  "primary": "6502-m10",
+  "also": [
+   "6502-m11",
+   "6502-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Sözleşmede bildirilen ayıplar dışındaki gizli ayıplara karşı tüketicinin seçimlik hakları saklıdır."
+ },
+ "n042": {
+  "primary": "6502-m52",
+  "also": [
+   "ticari-reklam-yonetmeligi-m31"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Abonelik feshi kalıcı veri saklayıcısıyla yapılabilir; kurulma yönteminden daha ağır koşul getirilemez."
+ },
+ "n013": {
+  "primary": "satis-sonrasi-hizmetler-yonetmeligi-m10",
+  "also": [
+   "6502-m11",
+   "6502-m58",
+   "satis-sonrasi-hizmetler-yonetmeligi-m4"
+  ],
+  "confidence": "orta",
+  "rationale": "Yetkili servis tamir süresi yönetmelik ekindeki azami süreyi geçemez; genel üst sınır otuz iş günüdür."
+ },
+ "c006": {
+  "primary": "garanti-belgesi-yonetmeligi-m5",
+  "also": [
+   "6502-m56"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Garanti belgesini düzenleyip tüketiciye verme ve bunu ispat yükümlülüğü satıcıya aittir."
+ },
+ "n065": {
+  "primary": "6502-m70",
+  "also": [
+   "6502-m68"
+  ],
+  "confidence": "orta",
+  "rationale": "Hakem heyetinde vekâlet ücretine hükmedilmez; tüketici aleyhine kararda tebligat ve bilirkişi giderlerini Bakanlık karşılar."
+ },
+ "c071": {
+  "primary": "6502-m68",
+  "also": [
+   "6502-m73",
+   "6502-m73/a"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Parasal sınır altındaki uyuşmazlıklarda tüketici hakem heyetine, üstünde arabuluculuk sonrası tüketici mahkemesine başvurulur."
+ },
+ "n080": {
+  "primary": "yenilenmis-urunler-yonetmeligi-m13",
+  "also": [
+   "6502-m57/a",
+   "yenilenmis-urunler-yonetmeligi-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yenilenmiş ürünlerde teslimden itibaren asgari bir yıl garanti zorunludur ve garanti hükümleri uygulanır."
+ },
+ "n071": {
+  "primary": "6098-m227",
+  "also": [
+   "6098-m219",
+   "6098-m225",
+   "6098-m229"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Gizlenen ayıp nedeniyle alıcı TBK uyarınca sözleşmeden dönerek aracı iade edip bedelini isteyebilir."
+ },
+ "n070": {
+  "primary": "6098-m120",
+  "also": [
+   "6098-m117",
+   "6098-m121",
+   "6098-m118"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Temerrüde düşen borçludan istenecek gecikme faizi oranı ve üst sınırı TBK m.120'de düzenlenir."
+ },
+ "c064": {
+  "primary": "ticari-reklam-yonetmeligi-m17",
+  "also": [
+   "ticari-reklam-yonetmeligi-m7",
+   "ticari-reklam-yonetmeligi-m9",
+   "6502-m61"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Genel çevresel beyanlar açıklamasız ve ispatsız kullanılırsa çevreye ilişkin yanıltıcı reklam sayılır."
+ },
+ "c028": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m2",
+  "also": [
+   "6502-m48"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yolcu taşıma hizmetleri Mesafeli Sözleşmeler Yönetmeliği kapsamı dışındadır; yasal cayma hakkı uygulanmaz."
+ },
+ "c046": {
+  "primary": "6502-m50",
+  "also": [
+   "6502-m47"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Devre tatil ve devre mülk sözleşmelerinde tüketiciye 14 gün koşulsuz cayma hakkı tanınır."
+ },
+ "c070": {
+  "primary": "6563-ekmadde4",
+  "also": [
+   "6563-ekmadde3"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Belirli işlem hacmi ve sayısını aşan e-ticaret platformları Bakanlıktan lisans almak zorundadır."
+ },
+ "n021": {
+  "primary": "garanti-belgesi-yonetmeligi-m6",
+  "also": [
+   "garanti-belgesi-yonetmeligi-m9",
+   "6502-m56"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Malın arızalanması halinde tamirde geçen süre garanti süresine eklenir."
+ },
+ "n050": {
+  "primary": "6502-m12",
+  "also": [
+   "6502-m11",
+   "6502-m10",
+   "6502-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Konutta teslim sonrası çıkan ayıplardan sorumluluk beş yıldır; tüketici seçimlik haklarını kullanabilir."
+ },
+ "n034": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m8",
+   "mesafeli-sozlesmeler-yonetmeligi-m12"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yanlış ürün ayıplı maldır; seçimlik hakların kullanımından doğan tüm kargo masraflarını satıcı karşılar."
+ },
+ "c056": {
+  "primary": "6502-m5",
+  "also": [
+   "6502-m4",
+   "6502-m17"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Tüketiciyle müzakere edilmeden eklenen aleyhe haksız şartlar kesin olarak hükümsüzdür; sözleşme değiştirilemez."
+ },
+ "n031": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m16",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m5",
+   "6502-m6",
+   "6098-m125"
+  ],
+  "confidence": "orta",
+  "rationale": "Satıcı sipariş konusu edimi ifa etmekle yükümlüdür; fiyat tek taraflı değiştirilemez, aynen ifa istenebilir."
+ },
+ "c076": {
+  "primary": "6502-m79",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Çocukların gıdayla karıştırabileceği yiyecek taklidi tehlikeli ürünlerin üretimi ve pazarlanması yasaktır."
+ },
+ "n017": {
+  "primary": "garanti-belgesi-yonetmeligi-m9",
+  "also": [
+   "6502-m56",
+   "6502-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Garanti süresinde tekrar arızalanan malda tüketici bedel iadesi, indirim veya değişim seçebilir."
+ },
+ "n022": {
+  "primary": "garanti-belgesi-yonetmeligi-m9",
+  "also": [
+   "6502-m56",
+   "6502-m11",
+   "satis-sonrasi-hizmetler-yonetmeligi-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Azami tamir süresi aşıldığında tüketici malın ayıpsız misli ile değiştirilmesini talep edebilir."
+ },
+ "c025": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m16",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m12/a",
+   "6502-m48"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Stok yokluğu imkânsızlık sayılmaz; iptal veya imkânsızlıkta tüm ödemeler en geç 14 günde iade edilir."
+ },
+ "c034": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m16",
+  "also": [
+   "6502-m4",
+   "mesafeli-sozlesmeler-yonetmeligi-m5",
+   "6502-m48"
+  ],
+  "confidence": "orta",
+  "rationale": "Satıcı siparişi taahhüt edilen sürede ifa etmelidir; sözleşme koşulları tüketici aleyhine tek taraflı değiştirilemez."
+ },
+ "c039": {
+  "primary": "YOK",
+  "also": [],
+  "confidence": "orta",
+  "rationale": "Açık fiyat hatasında esaslı yanılma hükümleri (TBK m.30-32) bu derlemde yer almamaktadır."
+ },
+ "n046": {
+  "primary": "6502-m19",
+  "also": [
+   "6502-m4",
+   "6502-m17"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Kalan borcun tamamı için hak saklı tutulmalı, 1/10 şartı dolmalı ve 30 gün uyarısı yapılmalıdır."
+ },
+ "c031": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m5",
+  "also": [
+   "6502-m48",
+   "6563-m3",
+   "6563-m4"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Mesafeli satış öncesi temel nitelikler, vergiler dahil toplam fiyat, teslim süresi ve cayma bilgileri zorunludur."
+ },
+ "c040": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m19",
+  "also": [
+   "6502-m7",
+   "6502-m6"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Açık onay olmadan kendiliğinden seçili sunulan ilave hizmet bedeli talep edilemez, alındıysa derhal iade edilir."
+ },
+ "c051": {
+  "primary": "6098-m120",
+  "also": [
+   "6502-m4",
+   "6502-m28"
+  ],
+  "confidence": "dusuk",
+  "rationale": "Genel temerrüt faizi TBK m.120'de düzenlenir; tüketici kredisi gecikme faizi tavan yönetmeliği derlemde yoktur."
+ },
+ "n047": {
+  "primary": "6502-m4",
+  "also": [
+   "6502-m68",
+   "6502-m5"
+  ],
+  "confidence": "orta",
+  "rationale": "Banka kredi ücret ve masraflarını TCMB belirler; haksız kesintiler için tüketici hakem heyetine başvurulabilir."
+ },
+ "n054": {
+  "primary": "ticari-reklam-yonetmeligi-m23/a",
+  "also": [
+   "ticari-reklam-yonetmeligi-m22",
+   "6502-m61"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Sosyal medya etkileyicilerinin reklam veya tanıtım ibaresini açıkça belirtmesi zorunludur, örtülü reklam yasaktır."
+ },
+ "c066": {
+  "primary": "6563-m6",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Ticari elektronik iletiler alıcıya önceden onay alınarak gönderilebilir; esnaf ve tacirler istisnadır."
+ },
+ "n041": {
+  "primary": "6502-m50",
+  "also": [
+   "6502-m47",
+   "ticari-reklam-yonetmeligi-m31"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Devre mülk dahil devre tatilde 14 gün cayma hakkı vardır; süre dolmadan ödeme alınamaz."
+ },
+ "n062": {
+  "primary": "6502-m48",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m12/a",
+   "6563-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Aracı hizmet sağlayıcının bedel iadesi müteselsil sorumluluğu ve ayıplı mal istisnası düzenlenmiştir."
+ },
+ "c067": {
+  "primary": "6563-m8",
+  "also": [
+   "6563-m11",
+   "6563-m12"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Hizmet sağlayıcı kolay ve ücretsiz ret imkânı sunmak ve üç iş gününde durdurmak zorundadır."
+ },
+ "n078": {
+  "primary": "yenilenmis-urunler-yonetmeligi-m10",
+  "also": [
+   "yenilenmis-urunler-yonetmeligi-m4"
+  ],
+  "confidence": "orta",
+  "rationale": "Yenilenmiş ürünle birlikte Bakanlıkça belirlenen bilgileri içeren sertifikanın verilmesi zorunludur."
+ },
+ "c080": {
+  "primary": "6502-m57/a",
+  "also": [
+   "yenilenmis-urunler-yonetmeligi-m5",
+   "yenilenmis-urunler-yonetmeligi-m16"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Mallar yalnızca Bakanlıktan yetki belgeli merkezlerde yenilenmesi şartıyla yenilenmiş ürün olarak satılabilir."
+ },
+ "n061": {
+  "primary": "6563-m9",
+  "also": [
+   "6502-m48",
+   "mesafeli-sozlesmeler-yonetmeligi-m12/a"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Aracı hizmet sağlayıcı hukuka aykırı üründen kuralen sorumlu değil; haberdar olunca kaldırmalıdır."
+ },
+ "n020": {
+  "primary": "garanti-belgesi-yonetmeligi-m11",
+  "also": [
+   "garanti-belgesi-yonetmeligi-m8",
+   "6502-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Kullanım hatası yetkili servis raporuyla belirlenir; tüketici bilirkişi tespiti için heyete başvurabilir."
+ },
+ "n064": {
+  "primary": "6502-m68",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Tüketici hakem heyeti başvuru parasal sınırı ve yıllık yeniden değerleme artışı burada düzenlenir."
+ },
+ "n007": {
+  "primary": "YOK",
+  "also": [],
+  "confidence": "orta",
+  "rationale": "Fiş kaybında kredi kartı slipiyle işlem yapma zorunluluğunu doğrudan düzenleyen madde yoktur."
+ },
+ "c061": {
+  "primary": "ticari-reklam-yonetmeligi-m29",
+  "also": [
+   "ticari-reklam-yonetmeligi-m13",
+   "ticari-reklam-yonetmeligi-m28",
+   "6502-m62"
+  ],
+  "confidence": "orta",
+  "rationale": "Malın tedariki ve varlığı konusunda aldatma haksız uygulamadır; stok sınırı reklamda belirtilmelidir."
+ },
+ "c077": {
+  "primary": "yenilenmis-urunler-yonetmeligi-m12",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yenilenmiş ürünlerde tüketici 14 gün içinde gerekçe göstermeksizin cayma hakkına sahiptir."
+ },
+ "n024": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m17",
+  "also": [
+   "6502-m10",
+   "6502-m11",
+   "6098-m226"
+  ],
+  "confidence": "orta",
+  "rationale": "Satıcı teslime kadar hasardan sorumludur; ilk altı ayda ayıpsızlık ispatı satıcıya aittir."
+ },
+ "c017": {
+  "primary": "6502-m15",
+  "also": [
+   "6502-m13",
+   "6502-m14"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı hizmette tüketici sözleşmeden dönerek ücret iadesi ve ayrıca tazminat talep edebilir."
+ },
+ "n033": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m12",
+  "also": [
+   "6502-m68",
+   "mesafeli-sozlesmeler-yonetmeligi-m12/a",
+   "6502-m48"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Satıcı 14 gün içinde ödemeyi karta tek seferde iade etmelidir; aksi halde heyete başvurulur."
+ },
+ "c072": {
+  "primary": "6502-m70",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Tüketici hakem heyeti kararına tebliğ tarihinden itibaren iki hafta içinde itiraz edilebilir."
+ },
+ "c019": {
+  "primary": "6502-m8",
+  "also": [
+   "6502-m11",
+   "6502-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Kararlaştırılan örnek veya modele uymayan mal ayıplı maldır ve tüketici seçimlik hak kullanabilir."
+ },
+ "n053": {
+  "primary": "ticari-reklam-yonetmeligi-m28/b",
+  "also": [
+   "6502-m63",
+   "6502-m62"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yalnızca satın alanlar yorum yapabilir, sahte değerlendirme yaptırılması yasaktır ve Reklam Kurulu denetler."
+ },
+ "c023": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m17",
+  "also": [
+   "6502-m10",
+   "6098-m226",
+   "6502-m11"
+  ],
+  "confidence": "orta",
+  "rationale": "Satıcı teslime kadar hasardan sorumludur; ilk altı ayda ispat satıcıda, TBK'da tespit gerekir."
+ },
+ "c026": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m15",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9",
+   "6502-m48",
+   "6502-m5"
+  ],
+  "confidence": "orta",
+  "rationale": "Mesafeli satışta indirimli giysi cayma istisnası değildir; mağaza içi satışta yasal cayma yoktur."
+ },
+ "c055": {
+  "primary": "6502-m41",
+  "also": [
+   "6502-m40",
+   "6098-m237"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ön ödemeli konutta resmi şekil şarttır; satıcı geçersizliği tüketici aleyhine ileri süremez."
+ },
+ "n068": {
+  "primary": "6502-m70",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Tüketici hakem heyeti kararları tarafları bağlar ve İcra İflas Kanunu ilamlı icra hükümleriyle uygulanır."
+ },
+ "n058": {
+  "primary": "6502-m63",
+  "also": [
+   "6502-m61",
+   "ticari-reklam-yonetmeligi-m28/b",
+   "ticari-reklam-yonetmeligi-m7"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Aldatıcı reklam ve sahte yorumlarda inceleme, durdurma ve yaptırım yetkisi Reklam Kuruluna aittir."
+ },
+ "n075": {
+  "primary": "6098-m122",
+  "also": [
+   "6098-m117",
+   "6098-m120",
+   "6098-m118"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Belirli vadede temerrüde düşen borçlu, temerrüt faizini aşan zararı kusursuzluğunu ispatlamadıkça öder."
+ },
+ "c057": {
+  "primary": "ticari-reklam-yonetmeligi-m14",
+  "also": [
+   "6502-m54",
+   "ticari-reklam-yonetmeligi-m29"
+  ],
+  "confidence": "yuksek",
+  "rationale": "İndirim öncesi fiyat son on günün en düşük fiyatıdır; gerçek indirim ispatı satıcıdadır."
+ },
+ "c049": {
+  "primary": "6502-m20",
+  "also": [
+   "6098-m258"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Taksitle satışta erken ödemede satıcı, faiz veya komisyon aldıysa gerekli indirimi yapmak zorundadır."
+ },
+ "n076": {
+  "primary": "6098-m227",
+  "also": [
+   "6098-m219",
+   "6098-m223",
+   "6098-m222"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Bireyler arası satışta satıcı ayıptan bilmese de sorumludur; alıcı sözleşmeden dönüp bedel isteyebilir."
+ },
+ "c016": {
+  "primary": "6502-m12",
+  "also": [
+   "6098-m231"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda zamanaşımı kuralen iki yıldır; ayıp ağır kusur veya hileyle gizlendiyse uygulanmaz."
+ },
+ "c033": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m11",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m12",
+   "mesafeli-sozlesmeler-yonetmeligi-m13"
+  ],
+  "confidence": "orta",
+  "rationale": "Cayma kullanımının ispatı tüketicidedir; öngörülen taşıyıcıya teslimle satıcının iade süresi başlar."
+ },
+ "n059": {
+  "primary": "6563-m8",
+  "also": [
+   "6563-m11",
+   "6563-m6",
+   "6563-m12"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Alıcı ticari iletileri gerekçesiz reddedebilir; Bakanlık elektronik sistemi üzerinden ret ve yaptırım uygulanır."
+ },
+ "n060": {
+  "primary": "6563-m11",
+  "also": [
+   "6563-m8",
+   "6563-m6",
+   "6563-m12"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Bakanlığın kurduğu elektronik sistem üzerinden onaylar kontrol edilip reddetme hakkı topluca kullanılabilir."
+ },
+ "c007": {
+  "primary": "6502-m56",
+  "also": [
+   "garanti-belgesi-yonetmeligi-m6"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Garanti süresi malın tüketiciye teslim tarihinden itibaren başlar ve asgari iki yıldır."
+ },
+ "c024": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m15",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m13",
+   "6502-m48"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yalnızca hijyen veya dijital içerik gibi istisnalarda ambalaj açılınca cayma hakkı düşer."
+ },
+ "n043": {
+  "primary": "6502-m37",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Sabit faizli konut kredisinde erken ödeme tazminatı kalan vadeye göre yüzde bir veya ikidir."
+ },
+ "c059": {
+  "primary": "ticari-reklam-yonetmeligi-m15",
+  "also": [
+   "ticari-reklam-yonetmeligi-m29",
+   "ticari-reklam-yonetmeligi-m13",
+   "ticari-reklam-yonetmeligi-m28"
+  ],
+  "confidence": "orta",
+  "rationale": "Çekiliş ikramiyesi teslim koşulları ve masrafları baştan açıklanmalıdır; aksi aldatıcı ticari uygulamadır."
+ },
+ "n003": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m10",
+   "6502-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıbı etiketle önceden bildirilmedikçe indirimli ayıplı malda tüketicinin sözleşmeden dönme hakkı saklıdır."
+ },
+ "c075": {
+  "primary": "6502-m80",
+  "also": [
+   "6502-m47/a"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yeni katılımcı bulma şartıyla kazanç vadeden piramit satış sistemlerinin kurulması ve yayılması yasaktır."
+ },
+ "c003": {
+  "primary": "6502-m11",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Satıcı tüketicinin seçtiği ayıpsız misli ile değişimi, orantısız güçlük olmadıkça yerine getirmek zorundadır."
+ },
+ "c042": {
+  "primary": "6502-m54",
+  "also": [
+   "6502-m6"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Etiket fiyatıyla kasa fiyatı farkında tüketici lehine fiyat uygulanır; teşhirdeki malın satışından kaçınılamaz."
+ },
+ "c008": {
+  "primary": "garanti-belgesi-yonetmeligi-m11",
+  "also": [
+   "garanti-belgesi-yonetmeligi-m8",
+   "6502-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Kullanım hatası iddiası raporla belgelenmeli; tüketici rapora karşı hakem heyetine veya mahkemeye başvurabilir."
+ },
+ "n030": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m16",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9",
+   "6502-m4",
+   "6098-m116"
+  ],
+  "confidence": "orta",
+  "rationale": "Taşıyıcıya teslim ifa sayılmaz; satıcı teslimat yükümlülüğünden sorumludur, ek kargo bedeli istenemez."
+ },
+ "c035": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m12/a",
+  "also": [
+   "6502-m48",
+   "6563-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Pazaryerinin hangi durumlarda satıcıyla müteselsilen sorumlu olduğu ve şikâyet sistemi yükümlülüğü düzenlenir."
+ },
+ "n073": {
+  "primary": "6098-m125",
+  "also": [
+   "6098-m123",
+   "6098-m117",
+   "6502-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Borçlu temerrüde düşerse uygun süre sonunda sözleşmeden dönülüp ödenen peşinat geri istenebilir."
+ },
+ "n077": {
+  "primary": "6502-m57/a",
+  "also": [
+   "yenilenmis-urunler-yonetmeligi-m13"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yenilenmiş ürünlere tüketiciye teslim tarihinden itibaren asgari bir yıl garanti verilmesi zorunludur."
+ },
+ "c053": {
+  "primary": "6502-m33",
+  "also": [
+   "6502-m4",
+   "6502-m36"
+  ],
+  "confidence": "orta",
+  "rationale": "Konut finansmanı kuruluşu sözleşme öncesi bilgi formu ile ücret ve değişken faiz bilgilerini vermelidir."
+ },
+ "n014": {
+  "primary": "garanti-belgesi-yonetmeligi-m9",
+  "also": [
+   "6502-m56",
+   "6502-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Onarım sonrası garanti içinde tekrar arızalanan malda bedel iadesi, değişim veya indirim istenebilir."
+ },
+ "c009": {
+  "primary": "6502-m58",
+  "also": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m12",
+   "satis-sonrasi-hizmetler-yonetmeligi-m5",
+   "satis-sonrasi-hizmetler-yonetmeligi-m4"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Üretici veya ithalatçı Bakanlıkça belirlenen kullanım ömrü boyunca satış sonrası hizmet ve parça sağlamak zorundadır."
+ },
+ "n052": {
+  "primary": "6502-m63",
+  "also": [
+   "6502-m54",
+   "6502-m78",
+   "ticari-reklam-yonetmeligi-m14"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Aldatıcı indirimler Reklam Kurulunca, fiyat etiketi ihlalleri Bakanlık, ticaret il müdürlükleri ve belediyelerce denetlenir."
+ },
+ "n072": {
+  "primary": "6098-m259",
+  "also": [
+   "6098-m260",
+   "6098-m253"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Taksitle satışta dönme hakkı saklı tutulmuş, şartlar oluşmuş ve süre verilmişse eşyalar geri istenebilir."
+ },
+ "n012": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m8",
+   "6502-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda sözleşmeden dönme hakkı tüketiciye aittir; satıcı tüketicinin seçtiği talebi yerine getirmelidir."
+ },
+ "n011": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m10",
+   "6502-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda değişim dahil seçimlik hak tüketiciye aittir; satıcı tüketiciyi tamire zorlayamaz."
+ },
+ "c045": {
+  "primary": "6502-m47",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "İş yeri dışında kurulan sözleşmelerde tüketici on dört gün içinde gerekçesiz cayma hakkına sahiptir."
+ },
+ "n066": {
+  "primary": "6502-m73/a",
+  "also": [
+   "6502-m68",
+   "6502-m73"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Tüketici hakem heyeti sınırını aşan tüketici mahkemesi davalarında dava öncesi arabuluculuk zorunlu dava şartıdır."
+ },
+ "n005": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m8",
+   "6502-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda seçimlik hak tüketiciye aittir; satıcının yalnızca indirim teklifini kabul zorunluluğu yoktur."
+ },
+ "n079": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m8",
+   "yenilenmis-urunler-yonetmeligi-m13",
+   "yenilenmis-urunler-yonetmeligi-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Taahhüt edilen pil sağlığını taşımayan yenilenmiş telefon ayıplıdır; iade veya ücretsiz onarım istenebilir."
+ },
+ "c004": {
+  "primary": "satis-sonrasi-hizmetler-yonetmeligi-m10",
+  "also": [
+   "6502-m11",
+   "6502-m58",
+   "garanti-belgesi-yonetmeligi-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yetkili serviste tamir süresi azami tamir süresini aşamaz; aşılırsa tüketici diğer seçimlik haklarını kullanabilir."
+ },
+ "n074": {
+  "primary": "6098-m219",
+  "also": [
+   "6098-m227",
+   "6098-m225",
+   "6098-m223"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Şahıstan satışta satıcı bildirdiği niteliklerden ve gizli ayıplardan sorumludur; alıcı seçimlik haklarını kullanabilir."
+ },
+ "n057": {
+  "primary": "ticari-reklam-yonetmeligi-m14",
+  "also": [
+   "6502-m61",
+   "6502-m62",
+   "ticari-reklam-yonetmeligi-m29"
+  ],
+  "confidence": "yuksek",
+  "rationale": "İndirimli satış reklamlarında hangi ürünlerin indirimde olduğu konusunda yanıltıcı ifadelere yer verilemez."
+ },
+ "c044": {
+  "primary": "6502-m52",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Abonelik süresinde sonlandırılmazsa hizmetten yararlanılsa dahi tüketiciden herhangi bir bedel talep edilemez."
+ },
+ "n039": {
+  "primary": "6502-m52",
+  "also": [
+   "6502-m5"
+  ],
+  "confidence": "orta",
+  "rationale": "Bir yıldan uzun abonelikler cezasız feshedilebilir; kullanılmayan ayların tümünü istemek haksız şart oluşturabilir."
+ },
+ "c022": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m16",
+  "also": [
+   "6502-m48"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Mesafeli satışta teslimat otuz günü aşarsa tüketici sözleşmeyi feshedip bedeli on dört günde geri alabilir."
+ },
+ "c043": {
+  "primary": "6502-m52",
+  "also": [
+   "6502-m5"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Belirsiz veya bir yıldan uzun süreli abonelikler gerekçesiz ve cezasız feshedilebilir; haksız şartlar geçersizdir."
+ },
+ "n067": {
+  "primary": "6502-m78",
+  "also": [
+   "6502-m75",
+   "6502-m54",
+   "6502-m77"
+  ],
+  "confidence": "yuksek",
+  "rationale": "İdari para cezası yetkisi Ticaret Bakanlığı ve ticaret il müdürlüklerindedir; etiket denetimine belediyeler de katılır."
+ },
+ "c058": {
+  "primary": "ticari-reklam-yonetmeligi-m23/a",
+  "also": [
+   "6502-m61",
+   "ticari-reklam-yonetmeligi-m22",
+   "6502-m77"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Sosyal medya etkileyicileri tanıtımın reklam olduğunu açıkça belirtmek zorundadır; örtülü ve aldatıcı reklam yasaktır."
+ },
+ "c027": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m15",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Tüketicinin istekleri veya kişisel ihtiyaçları doğrultusunda hazırlanan mallarda cayma hakkı kullanılamaz."
+ },
+ "n035": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m13",
+  "also": [
+   "6502-m48",
+   "mesafeli-sozlesmeler-yonetmeligi-m12",
+   "mesafeli-sozlesmeler-yonetmeligi-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Cayma süresinde olağan deneme kullanımdan sorumluluk doğmaz; satıcı bedeli on dört günde iade etmelidir."
+ },
+ "c065": {
+  "primary": "6563-m8",
+  "also": [
+   "6563-m6",
+   "6563-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Onaysız ticari ileti gönderilemez; alıcı istediği zaman reddedebilir ve gönderici üç iş gününde durdurmalıdır."
+ },
+ "n002": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m10",
+   "6502-m8"
+  ],
+  "confidence": "orta",
+  "rationale": "Ayıplı malda değişim hakkı tanınır; kanunda fiş kaybına ilişkin açık özel hüküm yer almaz."
+ },
+ "c015": {
+  "primary": "6502-m11",
+  "also": [
+   "garanti-belgesi-yonetmeligi-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Sözleşmeden dönmede tüketiciye ödediği bedelin tümü derhâl iade edilir; alışveriş çeki dayatılamaz."
+ },
+ "c052": {
+  "primary": "6502-m38",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Konut kredisinde tüketicinin açık talebi olmadan sigorta yaptırılamaz; sigortasız seçenek de sunulmalıdır."
+ },
+ "n026": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m12",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9",
+   "mesafeli-sozlesmeler-yonetmeligi-m5"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Satıcının belirttiği taşıyıcıyla iadede tüketici iade masrafından sorumlu tutulamaz; tüm ödemeler eksiksiz iade edilir."
+ },
+ "c074": {
+  "primary": "6502-m77",
+  "also": [
+   "6502-m63",
+   "6502-m61",
+   "6502-m78"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Aldatıcı ticari reklam yapanlara mecrasına göre Reklam Kurulu tarafından idari para cezası uygulanır."
+ },
+ "n051": {
+  "primary": "6502-m54",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Etiket fiyatı ile kasa fiyatı arasında fark varsa tüketici lehine olan fiyat uygulanır."
+ },
+ "c050": {
+  "primary": "6502-m27",
+  "also": [
+   "6502-m37",
+   "6502-m4"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Tüketici kredisinde erken kapatma indirimi yapılır; tazminat yalnızca sabit faizli konut kredisiyle sınırlıdır."
+ },
+ "n019": {
+  "primary": "satis-sonrasi-hizmetler-yonetmeligi-m14",
+  "also": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m11",
+   "satis-sonrasi-hizmetler-yonetmeligi-m10",
+   "6502-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Arıza on iş gününde giderilemezse üretici veya ithalatçı benzer özellikli geçici mal tahsis etmelidir."
+ },
+ "n028": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m15",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9",
+   "6502-m48"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Hijyen istisnası yalnızca koruyucu ambalajı açılmış ürünlerde geçerlidir; açılmamış parfümde cayma hakkı kullanılabilir."
+ },
+ "c063": {
+  "primary": "ticari-reklam-yonetmeligi-m10",
+  "also": [
+   "ticari-reklam-yonetmeligi-m8",
+   "6502-m61"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Reklamlar hiçbir rakip malı, hizmeti veya markayı aşağılayamaz ve karşılaştırmalı reklamlarda kötüleyemez."
+ },
+ "c012": {
+  "primary": "garanti-belgesi-yonetmeligi-m8",
+  "also": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m14",
+   "6502-m11",
+   "6502-m56"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Garanti süresinde ücretsiz onarım yükümlülüğünden satıcı, üretici, ithalatçı ve yetkili servis müteselsilen sorumludur."
+ },
+ "c054": {
+  "primary": "6502-m25",
+  "also": [
+   "6502-m26",
+   "6502-m36"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Belirli süreli tüketici kredisinde faiz oranı sabittir ve sözleşme sonrası tüketici aleyhine artırılamaz."
+ },
+ "c048": {
+  "primary": "6502-m44",
+  "also": [
+   "6502-m45",
+   "6098-m125",
+   "6098-m118"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ön ödemeli konutun taahhüt edilen sürede teslim zorunluluğu ve gecikmede dönme/tazminat hakları."
+ },
+ "n056": {
+  "primary": "6502-m63",
+  "also": [
+   "ticari-reklam-yonetmeligi-m14",
+   "6502-m54",
+   "6502-m61"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Aldatıcı indirim reklamları Reklam Kurulunca incelenip cezalandırılır; indirimde önceki 10 gün esas alınır."
+ },
+ "n025": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m16",
+  "also": [
+   "6502-m48"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Malın stokta bulunmaması edimin ifasının imkânsızlaşması sayılmaz; satıcı teslim yükümlülüğünden kurtulamaz."
+ },
+ "c038": {
+  "primary": "satis-sonrasi-hizmetler-yonetmeligi-m10",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m18"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Satış sonrası hizmet telefon hattında olağan ücret tarifesinden daha yüksek tarife seçilemez."
+ },
+ "n018": {
+  "primary": "6502-m58",
+  "also": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m12",
+   "satis-sonrasi-hizmetler-yonetmeligi-m14"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Kullanım ömrü boyunca bakım-onarım ve yedek parça zorunludur; sağlanmazsa tüketici tazminat isteyebilir."
+ },
+ "n008": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m10",
+   "6502-m8"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda sözleşmeden dönme seçimlik hakkı tüketiciye aittir; satıcı bedeli derhâl iade etmelidir."
+ },
+ "c010": {
+  "primary": "satis-sonrasi-hizmetler-yonetmeligi-m13",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Garanti süresi dışındaki ücretli onarımlarda değiştirilen eski yedek parçanın tüketiciye iadesi zorunludur."
+ },
+ "c068": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m5",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m6",
+   "6563-m3",
+   "6563-m4"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Mesafeli sözleşme kurulmadan önce verilmesi zorunlu tüm ön bilgilendirme unsurlarını ayrıntılı sayar."
+ },
+ "c069": {
+  "primary": "6502-m48",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m12/a",
+   "6563-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Aracı hizmet sağlayıcının talep sistemi kurma yükümlülüğü ve satıcıyla müteselsil sorumluluk hallerini düzenler."
+ },
+ "c079": {
+  "primary": "yenilenmis-urunler-yonetmeligi-m4",
+  "also": [
+   "yenilenmis-urunler-yonetmeligi-m16",
+   "ticari-reklam-yonetmeligi-m29"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yenilenmiş ürünün ambalajında açıkça yenilenmiş ibaresi ve yenileme merkezi bilgisi bulunması zorunludur."
+ },
+ "n036": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m12",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9",
+   "mesafeli-sozlesmeler-yonetmeligi-m16"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Malın tesliminden önce cayma bildirimi ulaştıktan itibaren satıcı tüm ödemeleri 14 günde iade eder."
+ },
+ "n009": {
+  "primary": "6502-m10",
+  "also": [
+   "6502-m11",
+   "garanti-belgesi-yonetmeligi-m11",
+   "6502-m12"
+  ],
+  "confidence": "yuksek",
+  "rationale": "İlk altı ayda çıkan ayıplar teslimde var sayılır; ayıpsızlığı ispat yükü satıcıdadır."
+ },
+ "n001": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m8",
+   "6502-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda tüketici sözleşmeden dönerek ödediği bedelin derhâl iadesini seçebilir; satıcı uymak zorundadır."
+ },
+ "n029": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m15",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Tüketicinin istekleri veya kişisel ihtiyaçları doğrultusunda hazırlanan mallarda cayma hakkı kullanılamaz."
+ },
+ "n069": {
+  "primary": "6098-m227",
+  "also": [
+   "6098-m223",
+   "6098-m219",
+   "6502-m12"
+  ],
+  "confidence": "orta",
+  "rationale": "Satılanın gizli ayıbında alıcı sözleşmeden dönerek iade isteyebilir; ikinci elde 6502 de uygulanabilir."
+ },
+ "c030": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m12",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m5"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Satıcının belirttiği taşıyıcıyla iadede veya taşıyıcı belirtilmemişse tüketici iade masrafından sorumlu tutulamaz."
+ },
+ "c078": {
+  "primary": "yenilenmis-urunler-yonetmeligi-m13",
+  "also": [
+   "6502-m57/a"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yenilenmiş ürünlerde garanti süresi malın tüketiciye teslim tarihinden itibaren asgari bir yıldır."
+ },
+ "c060": {
+  "primary": "ticari-reklam-yonetmeligi-m28/b",
+  "also": [
+   "6502-m62",
+   "ticari-reklam-yonetmeligi-m28"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Yalnızca satın alanlar değerlendirme yapabilir; doğru olmayan değerlendirme yaptırılması veya hizmet alınması yasaktır."
+ },
+ "c073": {
+  "primary": "6502-m73/a",
+  "also": [
+   "6502-m73",
+   "6502-m68"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Tüketici mahkemelerinde dava açılmadan önce arabulucuya başvurulması istisnalar dışında zorunlu dava şartıdır."
+ },
+ "n023": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m15",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9",
+   "mesafeli-sozlesmeler-yonetmeligi-m5"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Koruyucu unsurları açılmış ve sağlık/hijyen açısından iadesi uygun olmayan mallarda cayma istisnası bulunur."
+ },
+ "n015": {
+  "primary": "garanti-belgesi-yonetmeligi-m5",
+  "also": [
+   "garanti-belgesi-yonetmeligi-m8",
+   "6502-m56",
+   "6502-m11"
+  ],
+  "confidence": "orta",
+  "rationale": "Garanti belgesi verme ispatı satıcıdadır; fatura belge yerine geçmese de yasal onarım hakkı sürer."
+ },
+ "n004": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m8",
+   "6502-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda tüketici tamir yerine ayıpsız misli ile değişim seçimlik hakkını tercih edebilir."
+ },
+ "n049": {
+  "primary": "6502-m24",
+  "also": [
+   "6502-m27"
+  ],
+  "confidence": "yuksek",
+  "rationale": "14 gün içinde krediden caymada yalnızca anapara, kullanılan günün akdî faizi ve resmi masraf ödenir."
+ },
+ "n032": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m17",
+  "also": [
+   "6502-m10",
+   "6502-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Malın tüketiciye teslimine kadar kargodaki hasarlardan satıcı sorumludur; ilk 6 ayda ispat satıcıdadır."
+ },
+ "c005": {
+  "primary": "garanti-belgesi-yonetmeligi-m9",
+  "also": [
+   "6502-m56",
+   "6502-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Onarım hakkı sonrası garanti içinde tekrar arızalanan malda tüketici bedel iadesi isteyebilir; satıcı reddedemez."
+ },
+ "n044": {
+  "primary": "6098-m118",
+  "also": [
+   "6098-m125",
+   "6502-m44"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Temerrüde düşen borçlu geç ifa sebebiyle alacaklının uğradığı gecikme zararını tazminle yükümlüdür."
+ },
+ "n006": {
+  "primary": "6502-m11",
+  "also": [
+   "6502-m8",
+   "6502-m10"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı malda sözleşmeden dönme seçilirse satıcı ödenen bedelin tümünü derhâl iade etmek zorundadır."
+ },
+ "c062": {
+  "primary": "ticari-reklam-yonetmeligi-m24/a",
+  "also": [
+   "ticari-reklam-yonetmeligi-m24",
+   "6502-m61"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Çocuklara yönelik televizyon programlarında aşırı tüketimi tavsiye edilmeyen kırmızı kategori gıda reklamları yasaktır."
+ },
+ "c047": {
+  "primary": "6502-m51",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Paket turun esaslı unsuru değişirse tüketici sözleşmeden dönüp tüm bedelin kesintisiz iadesini isteyebilir."
+ },
+ "n048": {
+  "primary": "6502-m45",
+  "also": [
+   "6502-m44",
+   "6098-m125",
+   "6502-m4"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Satıcı yükümlülüklerini yerine getirmezse tüketici bedel ödemeden sözleşmeden dönüp ödediklerini geri alabilir."
+ },
+ "n063": {
+  "primary": "6563-m8",
+  "also": [
+   "6563-m11",
+   "6563-m12",
+   "6563-m6"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ret bildiriminden sonra üç iş günü içinde ileti durdurulmalıdır; yaptırım yetkisi Bakanlığa aittir."
+ },
+ "c020": {
+  "primary": "6502-m55",
+  "also": [
+   "6502-m8",
+   "6502-m11"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Malların Türkçe tanıtma ve kullanma kılavuzuyla sunulması zorunludur; teslim ispatı satıcıya aittir."
+ },
+ "c041": {
+  "primary": "6502-m7",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Sipariş edilmeyen mal gönderiminde tüketiciye hak ileri sürülemez; geri gönderme veya ödeme yükümlülüğü yoktur."
+ },
+ "c018": {
+  "primary": "6502-m15",
+  "also": [
+   "6502-m13",
+   "6098-m113",
+   "6098-m125"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Ayıplı hizmette tüketici yeniden görülme, ücretsiz onarım, bedel indirimi, dönme ve tazminat isteyebilir."
+ },
+ "c036": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m6",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m7",
+   "mesafeli-sozlesmeler-yonetmeligi-m8",
+   "6502-m48"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Sesli iletişimle kurulan sözleşmede ön bilgiler yazılı/kalıcı veriyle gönderilmeli; teyit edilmezse sözleşme kurulmamış sayılır."
+ },
+ "c013": {
+  "primary": "6502-m10",
+  "also": [
+   "6502-m12",
+   "garanti-belgesi-yonetmeligi-m11",
+   "6502-m56"
+  ],
+  "confidence": "yuksek",
+  "rationale": "İlk altı aylık karine dolsa da iki yıllık zamanaşımı ve garanti sorumluluğu devam eder."
+ },
+ "n055": {
+  "primary": "ticari-reklam-yonetmeligi-m29",
+  "also": [
+   "ticari-reklam-yonetmeligi-m15",
+   "ticari-reklam-yonetmeligi-m28",
+   "6502-m62"
+  ],
+  "confidence": "orta",
+  "rationale": "Çekiliş vaadiyle haksız ücret talep edilmesi aldatıcı ticari uygulama yasağı kapsamında değerlendirilir."
+ },
+ "n045": {
+  "primary": "6502-m29",
+  "also": [
+   "6502-m5"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Tüketicinin yazılı veya kalıcı veri saklayıcısıyla açık talebi olmaksızın kredi bağlantılı sigorta yaptırılamaz."
+ },
+ "c021": {
+  "primary": "mesafeli-sozlesmeler-yonetmeligi-m9",
+  "also": [
+   "mesafeli-sozlesmeler-yonetmeligi-m12",
+   "6502-m48",
+   "mesafeli-sozlesmeler-yonetmeligi-m13"
+  ],
+  "confidence": "yuksek",
+  "rationale": "Teslimden itibaren 14 günde gerekçesiz cayılabilir; öngörülen taşıyıcıyla iadede kargo masrafı satıcıya aittir."
+ },
+ "n037": {
+  "primary": "6502-m52",
+  "also": [],
+  "confidence": "yuksek",
+  "rationale": "Belirsiz süreli veya bir yıldan uzun belirli süreli abonelik sözleşmeleri cezasız feshedilebilir."
+ }
+}

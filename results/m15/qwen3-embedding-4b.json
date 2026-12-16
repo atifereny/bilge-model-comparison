@@ -1,0 +1,50 @@
+{
+ "key": "qwen3-embedding-4b",
+ "bolunen_parca_sayisi": 9,
+ "strict_once": {
+  "recall@1": 0.47468354430379744,
+  "recall@5": 0.8291139240506329,
+  "recall@10": 0.8987341772151899,
+  "mrr": 0.6314523251396993
+ },
+ "strict_sonra": {
+  "recall@1": 0.47468354430379744,
+  "recall@5": 0.8164556962025317,
+  "recall@10": 0.8924050632911392,
+  "mrr": 0.6306737436649152
+ },
+ "m15_sorgulari": {
+  "c024": {
+   "once": 1,
+   "sonra": 1
+  },
+  "c026": {
+   "once": 8,
+   "sonra": 10
+  },
+  "c027": {
+   "once": 3,
+   "sonra": 12
+  },
+  "c029": {
+   "once": 3,
+   "sonra": 6
+  },
+  "n023": {
+   "once": 5,
+   "sonra": 2
+  },
+  "n028": {
+   "once": 3,
+   "sonra": 3
+  },
+  "n029": {
+   "once": 6,
+   "sonra": 6
+  }
+ },
+ "diger_sorgu_degisimi": {
+  "bozuldi": 0,
+  "duzeldi": 0
+ }
+}

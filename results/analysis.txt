@@ -1,0 +1,29 @@
+FARK BGE-M3 (dense) - Bilge-embedding-1B r1: +0.057 [95% GA -0.013, +0.127] belirsiz
+FARK BGE-M3 (dense) - Bilge-embedding-1B r5: +0.082 [95% GA +0.013, +0.152] ANLAMLI
+FARK BGE-M3 (dense) - Bilge-embedding-1B mrr: +0.055 [95% GA +0.003, +0.106] ANLAMLI
+FARK Bilge-embedding-1B - BM25 (Snowball-TR kök) r1: +0.120 [95% GA +0.038, +0.203] ANLAMLI
+FARK Bilge-embedding-1B - BM25 (Snowball-TR kök) r5: +0.165 [95% GA +0.082, +0.247] ANLAMLI
+FARK Bilge-embedding-1B - BM25 (Snowball-TR kök) mrr: +0.146 [95% GA +0.081, +0.210] ANLAMLI
+FARK BGE-M3 (dense) - BM25 (Snowball-TR kök) r1: +0.177 [95% GA +0.095, +0.266] ANLAMLI
+FARK BGE-M3 (dense) - BM25 (Snowball-TR kök) r5: +0.247 [95% GA +0.171, +0.329] ANLAMLI
+FARK BGE-M3 (dense) - BM25 (Snowball-TR kök) mrr: +0.201 [95% GA +0.130, +0.271] ANLAMLI
+GA BM25 (Snowball-TR kök) r1: 0.272 [0.203, 0.342]
+GA BM25 (Snowball-TR kök) mrr: 0.366 [0.303, 0.429]
+GA BGE-M3 (dense) r1: 0.449 [0.373, 0.525]
+GA BGE-M3 (dense) mrr: 0.567 [0.502, 0.631]
+GA Bilge-embedding-1B r1: 0.392 [0.316, 0.468]
+GA Bilge-embedding-1B mrr: 0.512 [0.447, 0.577]
+--- uslup (neon) R@1 / n ---
+argo 12 {'BM25 (Snowball-TR kök)': 0.167, 'BGE-M3 (dense)': 0.083, 'Bilge-embedding-1B': 0.25}
+claude(etiketsiz) 79 {'BM25 (Snowball-TR kök)': 0.316, 'BGE-M3 (dense)': 0.506, 'Bilge-embedding-1B': 0.494}
+cumle 27 {'BM25 (Snowball-TR kök)': 0.222, 'BGE-M3 (dense)': 0.519, 'Bilge-embedding-1B': 0.259}
+hikaye 20 {'BM25 (Snowball-TR kök)': 0.25, 'BGE-M3 (dense)': 0.4, 'Bilge-embedding-1B': 0.35}
+kisa 20 {'BM25 (Snowball-TR kök)': 0.25, 'BGE-M3 (dense)': 0.4, 'Bilge-embedding-1B': 0.3}
+--- tum sistemlerin ilk 5te kacirdigi sorgu sayisi: 30
+--- Bilge'nin kacirip BGE-M3'un buldugu (R@5): 23 | tersi: 10
+--- ornek hatalar (Bilge R@1 yok, BGE-M3 R@1 var) ---
+c002 buzdolabı 8 ay sonra soğutmayı bıraktı satıcı kullanım hatası diyor ben ne yapmalıyım | gold: ['garanti-belgesi-yonetmeligi-m11', '6502-m10'] | Bilge top3: ['6098-m231', 'garanti-belgesi-yonetmeligi-m11', 'mesafeli-sozlesmeler-yonetmeligi-m13']
+c004 Arızalı televizyonu servise bıraktım, bir aydır haber yok, ne kadar bekleyeceğim? | gold: ['satis-sonrasi-hizmetler-yonetmeligi-m10'] | Bilge top3: ['6502-m15', 'satis-sonrasi-hizmetler-yonetmeligi-m10', '6502-m16']
+c005 Telefon 3. kez aynı arızayla servise gidiyor artık param geri verilsin istiyorum | gold: ['garanti-belgesi-yonetmeligi-m9', '6502-m11'] | Bilge top3: ['6502-m15', 'satis-sonrasi-hizmetler-yonetmeligi-m10', 'garanti-belgesi-yonetmeligi-m9']
+c013 Arabada 1 yıl sonra motor arızası çıktı, satıcı ayıp olduğunu ispat edemezsiniz diyor | gold: ['6502-m10'] | Bilge top3: ['6098-m225', 'satis-sonrasi-hizmetler-yonetmeligi-m10', '6098-m231']
+c065 Hiç üye olmadığım halde her gün reklam SMS’i geliyor, durdurmak istiyorum | gold: ['6563-m8', '6563-m6'] | Bilge top3: ['ticari-reklam-yonetmeligi-m23/a', 'ticari-reklam-yonetmeligi-m32', '6502-m77']

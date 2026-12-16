@@ -1,0 +1,14 @@
+# PyTorch'u CUDA 12.8 build'i ile kurun (RTX 50 serisi icin gerekli):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+sentence-transformers==6.3.0
+transformers==5.27.0
+huggingface_hub==2.7.0
+rank-bm25==0.2.2
+snowballstemmer==3.2.1
+pymupdf==2.2
+numpy==2.5.5
+requests==2.34.2
+gradio==6.33.0
+peft==0.22.0                # Jina-v3/-v5 LoRA adaptorleri
+# EmbeddingGemma-2 islemcisi torchvision ister (torch ile ayni CUDA build'i):
+#   pip install --no-deps torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128

@@ -1,0 +1,5 @@
+sorgu: 158 | TBK gold'u olmayan: 149
+BGE-M3 (önerilen) | TBK-gold'suz sorgularda R@1/R@5/MRR TBK dahil: [0.463, 0.732, 0.581] TBK hariç: [0.483, 0.765, 0.605] | yanlis ilk sonucun TBK olma orani: 11/80
+Bilge-embedding-1B (TÜ | TBK-gold'suz sorgularda R@1/R@5/MRR TBK dahil: [0.396, 0.644, 0.518] TBK hariç: [0.456, 0.711, 0.575] | yanlis ilk sonucun TBK olma orani: 27/90
+BM25 (anahtar kelime,  | TBK-gold'suz sorgularda R@1/R@5/MRR TBK dahil: [0.282, 0.483, 0.378] TBK hariç: [0.289, 0.503, 0.391] | yanlis ilk sonucun TBK olma orani: 19/107
+TBK gold'lu sorgu: 9 ['c016', 'n069', 'n070', 'n071', 'n072', 'n073', 'n074', 'n075', 'n076']

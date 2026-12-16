@@ -1,0 +1,50 @@
+{
+ "key": "jina-v3-hf",
+ "bolunen_parca_sayisi": 9,
+ "strict_once": {
+  "recall@1": 0.4936708860759494,
+  "recall@5": 0.7151898734177216,
+  "recall@10": 0.8227848101265823,
+  "mrr": 0.6019151444851829
+ },
+ "strict_sonra": {
+  "recall@1": 0.4936708860759494,
+  "recall@5": 0.7215189873417721,
+  "recall@10": 0.8417721518987342,
+  "mrr": 0.605186807860064
+ },
+ "m15_sorgulari": {
+  "c024": {
+   "once": 16,
+   "sonra": 7
+  },
+  "c026": {
+   "once": 114,
+   "sonra": 57
+  },
+  "c027": {
+   "once": 102,
+   "sonra": 55
+  },
+  "c029": {
+   "once": 23,
+   "sonra": 21
+  },
+  "n023": {
+   "once": 36,
+   "sonra": 6
+  },
+  "n028": {
+   "once": 17,
+   "sonra": 3
+  },
+  "n029": {
+   "once": 66,
+   "sonra": 48
+  }
+ },
+ "diger_sorgu_degisimi": {
+  "bozuldi": 0,
+  "duzeldi": 0
+ }
+}

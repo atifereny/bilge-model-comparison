@@ -1,0 +1,84 @@
+== Genel (siki altin, n=158) ==
+BM25               R@1 0.272  R@5 0.468  MRR 0.366
+BGE-M3             R@1 0.449  R@5 0.715  MRR 0.567
+Bilge              R@1 0.392  R@5 0.633  MRR 0.512
+e5-large           R@1 0.386  R@5 0.734  MRR 0.537
+Qwen3-0.6B         R@1 0.297  R@5 0.544  MRR 0.419
+BGE-M3+rerank20    R@1 0.386  R@5 0.684  MRR 0.526
+Bilge+rerank20     R@1 0.392  R@5 0.722  MRR 0.529
+
+== Eşli bootstrap farkları (BGE-M3 referans, %95 GA) ==
+e5-large - BGE-M3 R@1: -0.063 [-0.133, +0.006] belirsiz
+e5-large - BGE-M3 R@5: +0.019 [-0.038, +0.076] belirsiz
+Qwen3-0.6B - BGE-M3 R@1: -0.152 [-0.228, -0.070] ANLAMLI
+Qwen3-0.6B - BGE-M3 R@5: -0.171 [-0.247, -0.095] ANLAMLI
+BGE-M3+rerank20 - BGE-M3 R@1: -0.063 [-0.139, +0.013] belirsiz
+BGE-M3+rerank20 - BGE-M3 R@5: -0.032 [-0.095, +0.032] belirsiz
+Bilge - BGE-M3 R@1: -0.057 [-0.127, +0.013] belirsiz
+Bilge - BGE-M3 R@5: -0.082 [-0.152, -0.013] ANLAMLI
+Bilge+rerank20 - BGE-M3 R@1: -0.057 [-0.133, +0.019] belirsiz
+Bilge+rerank20 - BGE-M3 R@5: +0.006 [-0.070, +0.082] belirsiz
+
+== Reranker etkisi (BGE-M3 adaylari): R@1 ===
+reranker R@1'i bozdu: 23 sorgu, düzeltti: 13 sorgu
+Bilge+reranker: bozdu 23, düzeltti 23
+
+== Altın kaynağa göre R@1 (hata nerede?) ==
+6502                                         n= 65 {'BM25': 0.32, 'BGE-M3': 0.51, 'Bilge': 0.45, 'e5-large': 0.49}
+mesafeli-sozlesmeler-yonetmeligi             n= 33 {'BM25': 0.09, 'BGE-M3': 0.3, 'Bilge': 0.27, 'e5-large': 0.21}
+ticari-reklam-yonetmeligi                    n= 14 {'BM25': 0.43, 'BGE-M3': 0.5, 'Bilge': 0.57, 'e5-large': 0.5}
+garanti-belgesi-yonetmeligi                  n= 12 {'BM25': 0.17, 'BGE-M3': 0.5, 'Bilge': 0.33, 'e5-large': 0.17}
+6563                                         n= 10 {'BM25': 0.4, 'BGE-M3': 0.7, 'Bilge': 0.3, 'e5-large': 0.4}
+satis-sonrasi-hizmetler-yonetmeligi          n=  8 {'BM25': 0.5, 'BGE-M3': 0.38, 'Bilge': 0.38, 'e5-large': 0.5}
+yenilenmis-urunler-yonetmeligi               n=  8 {'BM25': 0.38, 'BGE-M3': 0.5, 'Bilge': 0.5, 'e5-large': 0.5}
+6098                                         n=  8 {'BM25': 0.0, 'BGE-M3': 0.12, 'Bilge': 0.25, 'e5-large': 0.12}
+
+== Sorgu uzunluğu (kelime) R@1 ==
+<=8   n= 39 {'BM25': 0.31, 'BGE-M3': 0.54, 'Bilge': 0.46, 'e5-large': 0.49}
+9-14  n= 61 {'BM25': 0.31, 'BGE-M3': 0.49, 'Bilge': 0.46, 'e5-large': 0.43}
+>=15  n= 58 {'BM25': 0.21, 'BGE-M3': 0.34, 'Bilge': 0.28, 'e5-large': 0.28}
+
+== Hata türü: BGE-M3 ve Bilge R@1 kaçıranlar, ilk sıradaki madde nereden? ==
+BGE-M3 kaçıran 87 {'başka mevzuat': 33, 'tartışmalı-altın (geçerli olabilir)': 14, 'komşu madde (aynı kaynak, ±1)': 7, 'aynı kaynak, uzak madde': 23, 'TBK maddesi (altın TBK değil)': 10}
+Bilge kaçıran 96 {'başka mevzuat': 35, 'TBK maddesi (altın TBK değil)': 26, 'aynı kaynak, uzak madde': 25, 'komşu madde (aynı kaynak, ±1)': 4, 'tartışmalı-altın (geçerli olabilir)': 6}
+e5-large kaçıran 97 {'başka mevzuat': 41, 'tartışmalı-altın (geçerli olabilir)': 17, 'aynı kaynak, uzak madde': 29, 'TBK maddesi (altın TBK değil)': 4, 'komşu madde (aynı kaynak, ±1)': 6}
+
+== Ortak hatalar: hiçbir sistemin ilk 5'te bulamadığı sorgular ==
+sayı: 27
+- c001 | Üç hafta önce aldığım telefonun ekranı kendi kendine titremeye başladı. Mağaza "markaya gidin" diyor, ne yapab | altın: 6502 m.m.11 | BGE-M3 ilk: yenilenmis-urunler-yonetmeli m.m.10
+- c023 | Kuryeden ürünü açtığımda içi kırık çıktı, tutanak tutmadan almam mı gerekirdi? | altın: mesafeli-sozlesmeler-yonetme m.m.17 | BGE-M3 ilk: 6098 m.m.223
+- c024 | Kutuyu açtığım için iade kabul etmiyorlar | altın: mesafeli-sozlesmeler-yonetme m.m.15 | BGE-M3 ilk: 6502 m.m.11
+- c026 | Tişört bedeni küçük geldi, "indirimli ürün iade edilmez" diyorlar | altın: mesafeli-sozlesmeler-yonetme m.m.15 | BGE-M3 ilk: 6502 m.m.11
+- c027 | Nişan için isme özel bastırdığım panoyu beğenmedim, iade edebilir miyim | altın: mesafeli-sozlesmeler-yonetme m.m.15 | BGE-M3 ilk: 6502 m.m.8
+- c028 | Uçak bileti aldım, cayma hakkım var mı? | altın: mesafeli-sozlesmeler-yonetme m.m.2 | BGE-M3 ilk: 6502 m.m.48
+- c029 | Yemek siparişi geç geldi soğuktu, iptal edebilir miyim | altın: mesafeli-sozlesmeler-yonetme m.m.15 | BGE-M3 ilk: satis-sonrasi-hizmetler-yone m.m.8
+- c035 | Pazaryerinden aldığım üründe satıcı cevap vermiyor, siteyi sorumlu tutabilir miyim | altın: mesafeli-sozlesmeler-yonetme m.m.12/A | BGE-M3 ilk: mesafeli-sozlesmeler-yonetme m.m.17
+- c040 | E-ticaret sitesinde sepetime ben istemeden sigorta eklenmiş | altın: mesafeli-sozlesmeler-yonetme m.m.19 | BGE-M3 ilk: 6502 m.m.29
+- c045 | Kapıya gelen satıcıdan tencere seti aldım, ertesi gün pişman oldum, vazgeçebilir miyim | altın: 6502 m.m.47 | BGE-M3 ilk: 6098 m.m.259
+- c050 | Banka kredisini kapatmak istiyorum, komisyon istiyorlar | altın: 6502 m.m.27 | BGE-M3 ilk: 6502 m.m.31
+- c061 | Reklamdaki ürün dükkâna gidince tükendi diyorlar ama başka ürün öneriyorlar | altın: ticari-reklam-yonetmeligi m.m.29 | BGE-M3 ilk: ticari-reklam-yonetmeligi m.m.24/A
+- n002 | fişi kaybolan defolu kıyafet değişim olur mu | altın: 6502 m.m.11 | BGE-M3 ilk: 6098 m.m.257
+- n011 | avmden aldigim tlf 3 gun snra acilmaz oldu magaza degisim yapmiyo tamire vercekmis napcam ya | altın: 6502 m.m.11 | BGE-M3 ilk: satis-sonrasi-hizmetler-yone m.m.10
+- n012 | yeni aldigim botun tabani 1 haftada ayrildi kasada iade yok sadece degisim var dediler sacmalik degil mi bu | altın: 6502 m.m.11 | BGE-M3 ilk: yenilenmis-urunler-yonetmeli m.m.12
+- n023 | internetten alınan kulaklık hijyen bahanesiyle iade reddi | altın: mesafeli-sozlesmeler-yonetme m.m.15 | BGE-M3 ilk: 6502 m.m.79
+- n024 | kargo kırık geldi tutanak tutturamadım ne yapmalıyım | altın: mesafeli-sozlesmeler-yonetme m.m.17 | BGE-M3 ilk: 6098 m.m.226
+- n028 | İnternetten aldığım parfümün kutusunu açmadan geri göndermek istedim, kozmetik ürünü iade alınmaz diye reddett | altın: mesafeli-sozlesmeler-yonetme m.m.15 | BGE-M3 ilk: 6502 m.m.11
+- n029 | Üzerine ismimi yazdırarak internetten sipariş ettiğim deri cüzdanı beğenmedim, 14 gün geçmeden geri yollayabil | altın: mesafeli-sozlesmeler-yonetme m.m.15 | BGE-M3 ilk: mesafeli-sozlesmeler-yonetme m.m.16
+- n031 | Bir alışveriş sitesinden indirimde 18.000 TL'ye robot süpürge sipariş ettim. Üç gün sonra satıcı fiyat hatalı  | altın: mesafeli-sozlesmeler-yonetme m.m.5 | BGE-M3 ilk: 6563 m.m.12
+- n038 | kapıdan su arıtma sattılar iptal etmek istiyorum | altın: 6502 m.m.47 | BGE-M3 ilk: 6098 m.m.281
+- n047 | Kredi çektiğimde dosya masrafı adı altında kesilen parayı geri almak için bankaya nasıl başvurabilirim? | altın: 6502 m.m.4 | BGE-M3 ilk: 6502 m.m.24
+- n062 | Bir e-ticaret sitesi üzerinden başka bir satıcıdan 8.000 TL'ye akıllı saat aldım, kutudan ucuz bir taklit ürün | altın: mesafeli-sozlesmeler-yonetme m.m.12/A | BGE-M3 ilk: 6563 m.Ek madde 1
+- n070 | borcunu zamanında ödemeyen kişiden gecikme faizi istemek | altın: 6098 m.m.120 | BGE-M3 ilk: 6502 m.m.37
+- n071 | Bir tanıdıktan ikinci el motosiklet aldım ama motorunun daha önce işlem gördüğünü benden gizlemiş, aracı geri  | altın: 6098 m.m.219 | BGE-M3 ilk: satis-sonrasi-hizmetler-yone m.m.13
+- n073 | Marangoza özel ölçü kitaplık yaptırdım, peşinatın yarısını verdim ama anlaştığımız tarihin üzerinden bir ay ge | altın: 6098 m.m.125 | BGE-M3 ilk: 6098 m.m.259
+- n076 | sahistan 2 el laptop aldim elden nakit verdim eve geldim sarj tutmuyo anakart arizali cikti adam artik benden  | altın: 6098 m.m.219 | BGE-M3 ilk: 6098 m.m.218
+
+== En çok yanlış 'çekim' yapan maddeler (BGE-M3 R@1 kaçıran, ilk sıra) ==
+7 satis-sonrasi-hizmetler-yonetmeligi m.m.10 | Servis istasyonlarının sorumlulukları
+5 6563 m.m.12 | Cezai hükümler
+4 mesafeli-sozlesmeler-yonetmeligi m.m.16 | Sözleşmenin ifası ve teslimat
+4 6502 m.m.11 | Tüketicinin seçimlik hakları
+4 ticari-reklam-yonetmeligi m.m.27 | Diğer hususlar
+3 satis-sonrasi-hizmetler-yonetmeligi m.m.13 | Değiştirilen parçanın iadesi
+3 garanti-belgesi-yonetmeligi m.m.9 | Tüketicinin diğer hakları
+2 mesafeli-sozlesmeler-yonetmeligi m.m.17 | Zarardan sorumluluk

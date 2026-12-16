@@ -1,0 +1,50 @@
+{
+ "key": "bge-m3",
+ "bolunen_parca_sayisi": 9,
+ "strict_once": {
+  "recall@1": 0.44936708860759494,
+  "recall@5": 0.7151898734177216,
+  "recall@10": 0.7974683544303798,
+  "mrr": 0.5666876700634499
+ },
+ "strict_sonra": {
+  "recall@1": 0.4620253164556962,
+  "recall@5": 0.7341772151898734,
+  "recall@10": 0.810126582278481,
+  "mrr": 0.5798254790194913
+ },
+ "m15_sorgulari": {
+  "c024": {
+   "once": 9,
+   "sonra": 1
+  },
+  "c026": {
+   "once": 114,
+   "sonra": 32
+  },
+  "c027": {
+   "once": 91,
+   "sonra": 48
+  },
+  "c029": {
+   "once": 67,
+   "sonra": 41
+  },
+  "n023": {
+   "once": 46,
+   "sonra": 1
+  },
+  "n028": {
+   "once": 30,
+   "sonra": 5
+  },
+  "n029": {
+   "once": 59,
+   "sonra": 58
+  }
+ },
+ "diger_sorgu_degisimi": {
+  "bozuldi": 0,
+  "duzeldi": 0
+ }
+}

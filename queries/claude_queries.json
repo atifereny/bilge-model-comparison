@@ -1,0 +1,686 @@
+[
+ {
+  "id": "c001",
+  "q": "Üç hafta önce aldığım telefonun ekranı kendi kendine titremeye başladı. Mağaza \"markaya gidin\" diyor, ne yapabilirim?",
+  "draft": [
+   "6502-m11",
+   "6502-m9",
+   "satis-sonrasi-hizmetler-yonetmeligi-m14"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c002",
+  "q": "buzdolabı 8 ay sonra soğutmayı bıraktı satıcı kullanım hatası diyor ben ne yapmalıyım",
+  "draft": [
+   "garanti-belgesi-yonetmeligi-m11",
+   "6502-m10"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c003",
+  "q": "Aldığım çamaşır makinesini tamir istemiyorum, yenisiyle değiştirmek istiyorum. Satıcı mecbur mu?",
+  "draft": [
+   "6502-m11"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c004",
+  "q": "Arızalı televizyonu servise bıraktım, bir aydır haber yok, ne kadar bekleyeceğim?",
+  "draft": [
+   "garanti-belgesi-yonetmeligi-m8",
+   "satis-sonrasi-hizmetler-yonetmeligi-m10"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c005",
+  "q": "Telefon 3. kez aynı arızayla servise gidiyor artık param geri verilsin istiyorum",
+  "draft": [
+   "garanti-belgesi-yonetmeligi-m9",
+   "6502-m11"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c006",
+  "q": "İki yıl garantili diye aldığım ürünün garanti belgesi kutudan çıkmadı. Belge vermek zorunda değil mi?",
+  "draft": [
+   "garanti-belgesi-yonetmeligi-m5",
+   "garanti-belgesi-yonetmeligi-m7"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c007",
+  "q": "Aldığım ürünün garantisi kaç yıl, süre ne zaman başlıyor?",
+  "draft": [
+   "garanti-belgesi-yonetmeligi-m6"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c008",
+  "q": "Garantideki laptopun anakartı yandı, servis \"sıvı teması var\" diyerek ücret istiyor",
+  "draft": [
+   "garanti-belgesi-yonetmeligi-m11",
+   "garanti-belgesi-yonetmeligi-m8"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c009",
+  "q": "Yedek parça bulamıyoruz diyorlar, cihaz 5 yaşında. Üretici ne kadar süre parça bulundurmak zorunda?",
+  "draft": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m12"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c010",
+  "q": "Servis ücretli onarım yaptı ama değiştirilen eski parçayı bana vermedi",
+  "draft": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m13"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c011",
+  "q": "Yetkili servis yaptığı işe fatura veya fiş vermedi, bir belge alma hakkım var mı",
+  "draft": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m11"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c012",
+  "q": "Kombim garanti süresinde bozuldu, satıcı ile servis birbirine yönlendiriyor",
+  "draft": [
+   "satis-sonrasi-hizmetler-yonetmeligi-m14",
+   "6502-m9"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c013",
+  "q": "Arabada 1 yıl sonra motor arızası çıktı, satıcı ayıp olduğunu ispat edemezsiniz diyor",
+  "draft": [
+   "6502-m10",
+   "6502-m8"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c014",
+  "q": "İkinci el aldığım telefon bozuk çıktı, satıcı \"ikinci el bu yüzden iade yok\" diyor",
+  "draft": [
+   "6502-m9",
+   "6098-m221"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c015",
+  "q": "Satıcı bozuk telefon için para iadesi yerine alışveriş çeki vermek istiyor, kabul etmek zorunda mıyım?",
+  "draft": [
+   "6502-m11"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c016",
+  "q": "Mal kusurlu çıktı fakat alışverişten 2.5 yıl geçti, hâlâ hak iddia edebilir miyim",
+  "draft": [
+   "6502-m12",
+   "6098-m231"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c017",
+  "q": "Kuaför saçımı yaktı, hizmet kötüydü, ücret iadesi istiyorum",
+  "draft": [
+   "6502-m13",
+   "6502-m15"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c018",
+  "q": "Tadilat ustası işi yarım bıraktı, yaptığı kısım da kusurlu, ne yapabilirim",
+  "draft": [
+   "6502-m13",
+   "6502-m15"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c019",
+  "q": "Satın aldığım koltuk takımının rengi vitrindeki ile aynı değil",
+  "draft": [
+   "6502-m8"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c020",
+  "q": "Ürünün Türkçe kullanma kılavuzu yoktu, cihazı kullanamadım",
+  "draft": [
+   "6502-m55"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c021",
+  "q": "internetten aldığım ayakkabı olmadı, 14 gün içinde iade edebilir miyim, kargo parasını kim öder",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9",
+   "mesafeli-sozlesmeler-yonetmeligi-m11",
+   "mesafeli-sozlesmeler-yonetmeligi-m13"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c022",
+  "q": "Online siparişim 40 gündür gelmedi, parayı geri istiyorum",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m16"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c023",
+  "q": "Kuryeden ürünü açtığımda içi kırık çıktı, tutanak tutmadan almam mı gerekirdi?",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m17"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c024",
+  "q": "Kutuyu açtığım için iade kabul etmiyorlar",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m13",
+   "mesafeli-sozlesmeler-yonetmeligi-m15"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c025",
+  "q": "Sipariş verdim ürün stokta yok deyip para iadesini 2 haftadır yapmadılar",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m16",
+   "mesafeli-sozlesmeler-yonetmeligi-m12"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c026",
+  "q": "Tişört bedeni küçük geldi, \"indirimli ürün iade edilmez\" diyorlar",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m9",
+   "mesafeli-sozlesmeler-yonetmeligi-m15"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c027",
+  "q": "Nişan için isme özel bastırdığım panoyu beğenmedim, iade edebilir miyim",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m15"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c028",
+  "q": "Uçak bileti aldım, cayma hakkım var mı?",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m15"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c029",
+  "q": "Yemek siparişi geç geldi soğuktu, iptal edebilir miyim",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m15"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c030",
+  "q": "Site iade kargo ücretini benden alıyor, bu yasal mı?",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m11",
+   "mesafeli-sozlesmeler-yonetmeligi-m13",
+   "mesafeli-sozlesmeler-yonetmeligi-m12"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c031",
+  "q": "Siteden alışveriş yapmadan önce fiyat, teslim süresi gibi hangi bilgileri vermek zorunlular?",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m5",
+   "6502-m48"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c032",
+  "q": "Ürünü iade ettim 20 gün oldu para hesabıma gelmedi",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m12"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c033",
+  "q": "Cayma süresi içinde ürünü kargoya verdim ama satıcı ben almadım diyor, nasıl ispatlarım",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m20",
+   "mesafeli-sozlesmeler-yonetmeligi-m11"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c034",
+  "q": "Satıcı siparişimi tek taraflı iptal etti, fiyat değişti diye para iade etmiş",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m16",
+   "6502-m48"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c035",
+  "q": "Pazaryerinden aldığım üründe satıcı cevap vermiyor, siteyi sorumlu tutabilir miyim",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m12/a",
+   "6563-ekmadde2"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c036",
+  "q": "Telefonda sözlü onay verdim, ama sonra yazılı bir şey gelmedi, sözleşme geçerli mi",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m7",
+   "6502-m48"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c037",
+  "q": "Ödeme ekranında bilmediğim ek ücretler çıktı, onay vermemiştim",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m19"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c038",
+  "q": "Servise ulaşmak için aradığım çağrı merkezi dakika başı yüksek ücret kesiyor",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m18"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c039",
+  "q": "Fiyat hatası yüzünden 1000 liralık ürün 10 liraya göründü, sipariş verdim iptal ettiler",
+  "draft": [
+   "6502-m54",
+   "mesafeli-sozlesmeler-yonetmeligi-m16"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c040",
+  "q": "E-ticaret sitesinde sepetime ben istemeden sigorta eklenmiş",
+  "draft": [
+   "mesafeli-sozlesmeler-yonetmeligi-m19"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c041",
+  "q": "Adresime ben istemediğim bir kitap gönderdiler, fatura da yolladılar ödemek zorunda mıyım",
+  "draft": [
+   "6502-m7"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c042",
+  "q": "Satıcı bu fiyata ürün yok diye reddediyor ama vitrinde etiketi 500 lira",
+  "draft": [
+   "6502-m54",
+   "6502-m6"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c043",
+  "q": "Spor salonu üyeliğini iptal ettirmek istiyorum ama taahhüt süresi var, ceza istiyorlar",
+  "draft": [
+   "6502-m52"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c044",
+  "q": "İnternet aboneliğimi iptal ettim ama faturalar gelmeye devam ediyor",
+  "draft": [
+   "6502-m52"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c045",
+  "q": "Kapıya gelen satıcıdan tencere seti aldım, ertesi gün pişman oldum, vazgeçebilir miyim",
+  "draft": [
+   "6502-m47"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c046",
+  "q": "Tatil köyü için seminer yaptılar, imza attırdılar, devre mülkü iptal edebilir miyim",
+  "draft": [
+   "6502-m50"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c047",
+  "q": "Tur şirketi tatil tarihini değiştirdi, ücret iadesi istiyorum",
+  "draft": [
+   "6502-m51"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c048",
+  "q": "Aldığım dairenin teslimi 2 yıl gecikti, müteahhit hâlâ vermedi",
+  "draft": [
+   "6502-m44",
+   "6502-m45"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c049",
+  "q": "Taksitle aldığım televizyonu 5 taksit kala hepsini erken ödemek istiyorum, indirim var mı",
+  "draft": [
+   "6502-m20"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c050",
+  "q": "Banka kredisini kapatmak istiyorum, komisyon istiyorlar",
+  "draft": [
+   "6502-m27"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c051",
+  "q": "Kredi borcumu geç ödedim, gecikme faizi ne kadar olur",
+  "draft": [
+   "6502-m28"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c052",
+  "q": "Konut kredisinde banka sigortayı mecbur kıldı",
+  "draft": [
+   "6502-m38"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c053",
+  "q": "Konut kredisi sözleşmesi imzalamadan önce bankanın bana vermesi gereken bilgiler neler",
+  "draft": [
+   "6502-m33"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c054",
+  "q": "Bankadan kredi çekerken faiz oranını sonradan artırdılar, bu mümkün mü",
+  "draft": [
+   "6502-m26",
+   "6502-m25"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c055",
+  "q": "Ev almak için müteahhide peşin para verdim, sözleşme yok, hak kaybı olur mu",
+  "draft": [
+   "6502-m41",
+   "6502-m42"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c056",
+  "q": "Taksitle aldığım elektronik eşya sözleşmesine ben kabul etmediğim şartlar eklenmiş",
+  "draft": [
+   "6502-m5",
+   "6502-m17"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c057",
+  "q": "Mağazada \"yüzde 50 indirim\" yazıyor ama fiyat bir hafta önce de aynıydı",
+  "draft": [
+   "ticari-reklam-yonetmeligi-m14",
+   "ticari-reklam-yonetmeligi-m29"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c058",
+  "q": "Instagram fenomeni reklam olduğunu belirtmeden bir ürünü tanıttı, ürün sahte çıktı",
+  "draft": [
+   "ticari-reklam-yonetmeligi-m23/a",
+   "ticari-reklam-yonetmeligi-m22"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c059",
+  "q": "Sosyal medyada çekilişi kazandığımı söylediler ama kargo parası istiyorlar",
+  "draft": [
+   "ticari-reklam-yonetmeligi-m15"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c060",
+  "q": "Satıcı kendi ürününe sahte yorum yazıyor gibi, bunu yasaklayan kural var mı",
+  "draft": [
+   "ticari-reklam-yonetmeligi-m28/b"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c061",
+  "q": "Reklamdaki ürün dükkâna gidince tükendi diyorlar ama başka ürün öneriyorlar",
+  "draft": [
+   "6502-m6",
+   "ticari-reklam-yonetmeligi-m30"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c062",
+  "q": "Çocuklara yönelik televizyon reklamlarında şekerli ürünler sürekli çıkıyor, düzenleme var mı",
+  "draft": [
+   "ticari-reklam-yonetmeligi-m24/a",
+   "ticari-reklam-yonetmeligi-m24"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c063",
+  "q": "Rakip firma reklamında bizim ürünümüzü kötü gösteriyor",
+  "draft": [
+   "ticari-reklam-yonetmeligi-m10",
+   "ticari-reklam-yonetmeligi-m8"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c064",
+  "q": "Bu ürün çevre dostu diyen reklam yanıltıcı olabilir mi",
+  "draft": [
+   "ticari-reklam-yonetmeligi-m17"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c065",
+  "q": "Hiç üye olmadığım halde her gün reklam SMS’i geliyor, durdurmak istiyorum",
+  "draft": [
+   "6563-m6",
+   "6563-m8"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c066",
+  "q": "Alıcıya reklam amaçlı mesaj göndermeden önce izin almak gerekir mi",
+  "draft": [
+   "6563-m6"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c067",
+  "q": "Siteden mail gelmesini istemiyorum, çıkma bağlantısı çalışmıyor",
+  "draft": [
+   "6563-m8",
+   "6563-m7"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c068",
+  "q": "Online mağaza sipariş onayından önce bana hangi bilgileri vermeli",
+  "draft": [
+   "6563-m3",
+   "6563-m4"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c069",
+  "q": "Pazaryerindeki satıcıyı şikâyet ettim, platform \"ben satıcı değilim\" diyor",
+  "draft": [
+   "6563-ekmadde2",
+   "6563-ekmadde3"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c070",
+  "q": "Online platform kurmak için izin ya da lisans almak gerekir mi",
+  "draft": [
+   "6563-ekmadde4"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c071",
+  "q": "Mağaza param iade etmiyor, nereye başvuracağım hakem heyeti mi mahkeme mi",
+  "draft": [
+   "6502-m68",
+   "6502-m73"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c072",
+  "q": "Tüketici hakem heyeti kararına itiraz süresi ne kadar",
+  "draft": [
+   "6502-m70"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c073",
+  "q": "Tüketici mahkemesine dava açmadan önce arabulucuya gitmek zorunda mıyım",
+  "draft": [
+   "6502-m73/a"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c074",
+  "q": "Yanıltıcı reklam yapan firmaya idari para cezası veriliyor mu",
+  "draft": [
+   "6502-m77",
+   "6502-m62"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c075",
+  "q": "Paraya para kazandıran üye getirme sistemi yasal mı",
+  "draft": [
+   "6502-m80"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c076",
+  "q": "Yiyecek görünümlü oyuncaklar çocuklar için yasak mı",
+  "draft": [
+   "6502-m79"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c077",
+  "q": "Yenilenmiş telefon aldım, 14 günde vazgeçebilir miyim",
+  "draft": [
+   "yenilenmis-urunler-yonetmeligi-m12"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c078",
+  "q": "Yenilenmiş ürünlerde garanti süresi ne kadar",
+  "draft": [
+   "yenilenmis-urunler-yonetmeligi-m13"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c079",
+  "q": "Yenilenmiş diye satılan ürünün kutusunda yeni yazıyor, kandırıldım mı",
+  "draft": [
+   "yenilenmis-urunler-yonetmeligi-m4",
+   "6502-m57/a"
+  ],
+  "by": "claude"
+ },
+ {
+  "id": "c080",
+  "q": "Yetki belgesi olmayan firma yenilenmiş ürün satabilir mi",
+  "draft": [
+   "yenilenmis-urunler-yonetmeligi-m5",
+   "yenilenmis-urunler-yonetmeligi-m6"
+  ],
+  "by": "claude"
+ }
+]

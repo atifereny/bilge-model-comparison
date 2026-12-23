@@ -35,7 +35,7 @@ Claude yazımı (n=79): BM25 0.316, BGE-M3 0.506, Bilge 0.494. Neon yazımı: c�
 
 ## Sınırlar
 - Küçük (158) ve sentetik sorgu seti; üslup ve konu dağılımı bizim seçimimiz. Gerçek kullanıcı yazımıyla sonuçlar değişebilir.
-- Gold'un hukuki doğruluğu iki LLM'in ve bizim yorumumuz; avukat onaylı değil.
+- Gold'un hukuki doğruluğu iki LLM'in ve bizim yorumumuz; yalnız 50 çift tek bir hukukçuyla ön kontrolden geçti (bkz. README).
 - Sorgu süresi: batch=1, ısınma sonrası, GPU, uçtan uca (kodlama + benzerlik + sıralama). BM25 CPU'da. Hibrit gecikmesi bileşen toplamıdır.
 - Bilge lisansı: herkese açık kullanımda "Built with Bilge" + https://bilge.gov.tr/license atfı gerekir. Sonuçlar TÜBİTAK onayı değildir.
 - Ticari Reklam m.13 (4): kaynak PDF'te ₺ glifi "¨" görünüyor (kaynağa sadık).

@@ -1,0 +1,1452 @@
+{
+ "key": "snowflake-arctic-embed-l-v2",
+ "model": "Snowflake/snowflake-arctic-embed-l-v2.0",
+ "revision": "ac6544c8a46e00af67e330e85a9028c66b8cfd9a",
+ "note": "fp16, prompt_name=query (resmi), belge onekisiz",
+ "dim": 1024,
+ "strict": {
+  "recall@1": 0.4177215189873418,
+  "recall@5": 0.7215189873417721,
+  "recall@10": 0.7721518987341772,
+  "mrr": 0.5476682889189619
+ },
+ "lenient": {
+  "recall@1": 0.4936708860759494,
+  "recall@5": 0.8291139240506329,
+  "recall@10": 0.8924050632911392,
+  "mrr": 0.6332989794535656
+ },
+ "latency": {
+  "p50_ms": 19.551099991076626,
+  "p95_ms": 26.528100002906285,
+  "mean_ms": 22.800713290237155
+ },
+ "index_s": 1.2513707000034628,
+ "peak_vram_gb": 1.307746816,
+ "gpu": "NVIDIA GeForce RTX 5070 Ti",
+ "dtype": "torch.float16",
+ "per_query": [
+  {
+   "id": "c001",
+   "rank_of_gold": 7,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m11",
+    "garanti-belgesi-yonetmeligi-m9",
+    "yenilenmis-urunler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "c002",
+   "rank_of_gold": 1,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m11",
+    "6502-m58",
+    "satis-sonrasi-hizmetler-yonetmeligi-m8"
+   ]
+  },
+  {
+   "id": "c003",
+   "rank_of_gold": 2,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m8",
+    "6502-m11",
+    "garanti-belgesi-yonetmeligi-m9"
+   ]
+  },
+  {
+   "id": "c004",
+   "rank_of_gold": 1,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "6502-m12",
+    "garanti-belgesi-yonetmeligi-m9"
+   ]
+  },
+  {
+   "id": "c005",
+   "rank_of_gold": 1,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m9",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "6502-m11"
+   ]
+  },
+  {
+   "id": "c006",
+   "rank_of_gold": 2,
+   "top3": [
+    "6502-m56",
+    "garanti-belgesi-yonetmeligi-m5",
+    "garanti-belgesi-yonetmeligi-m7"
+   ]
+  },
+  {
+   "id": "c007",
+   "rank_of_gold": 1,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m6",
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "6502-m56"
+   ]
+  },
+  {
+   "id": "c008",
+   "rank_of_gold": 3,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m9",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "garanti-belgesi-yonetmeligi-m8"
+   ]
+  },
+  {
+   "id": "c009",
+   "rank_of_gold": 21,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "satis-sonrasi-hizmetler-yonetmeligi-m13",
+    "6502-m58"
+   ]
+  },
+  {
+   "id": "c010",
+   "rank_of_gold": 1,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m13",
+    "garanti-belgesi-yonetmeligi-m8",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10"
+   ]
+  },
+  {
+   "id": "c011",
+   "rank_of_gold": 1,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m11",
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "satis-sonrasi-hizmetler-yonetmeligi-m6"
+   ]
+  },
+  {
+   "id": "c012",
+   "rank_of_gold": 2,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "satis-sonrasi-hizmetler-yonetmeligi-m14",
+    "6502-m58"
+   ]
+  },
+  {
+   "id": "c013",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m10",
+    "6098-m231",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10"
+   ]
+  },
+  {
+   "id": "c014",
+   "rank_of_gold": 5,
+   "top3": [
+    "6098-m228",
+    "6098-m227",
+    "6098-m226"
+   ]
+  },
+  {
+   "id": "c015",
+   "rank_of_gold": 4,
+   "top3": [
+    "6098-m227",
+    "6098-m228",
+    "6098-m229"
+   ]
+  },
+  {
+   "id": "c016",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m12",
+    "6098-m231",
+    "6502-m16"
+   ]
+  },
+  {
+   "id": "c017",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m15",
+    "6502-m11",
+    "6098-m229"
+   ]
+  },
+  {
+   "id": "c018",
+   "rank_of_gold": 42,
+   "top3": [
+    "6098-m225",
+    "6098-m113",
+    "6098-m218"
+   ]
+  },
+  {
+   "id": "c019",
+   "rank_of_gold": 2,
+   "top3": [
+    "6502-m10",
+    "6502-m8",
+    "6098-m227"
+   ]
+  },
+  {
+   "id": "c020",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m55",
+    "garanti-belgesi-yonetmeligi-m11",
+    "yenilenmis-urunler-yonetmeligi-m4"
+   ]
+  },
+  {
+   "id": "c021",
+   "rank_of_gold": 3,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m12",
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "mesafeli-sozlesmeler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "c022",
+   "rank_of_gold": 3,
+   "top3": [
+    "6502-m45",
+    "6098-m255",
+    "mesafeli-sozlesmeler-yonetmeligi-m16"
+   ]
+  },
+  {
+   "id": "c023",
+   "rank_of_gold": 126,
+   "top3": [
+    "6098-m223",
+    "6098-m251",
+    "6502-m10"
+   ]
+  },
+  {
+   "id": "c024",
+   "rank_of_gold": 15,
+   "top3": [
+    "6098-m250",
+    "6098-m251",
+    "6502-m51"
+   ]
+  },
+  {
+   "id": "c025",
+   "rank_of_gold": 1,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "6098-m228",
+    "6098-m269"
+   ]
+  },
+  {
+   "id": "c026",
+   "rank_of_gold": 24,
+   "top3": [
+    "6502-m51",
+    "garanti-belgesi-yonetmeligi-m9",
+    "6098-m228"
+   ]
+  },
+  {
+   "id": "c027",
+   "rank_of_gold": 103,
+   "top3": [
+    "6098-m250",
+    "6098-m248",
+    "6098-m252"
+   ]
+  },
+  {
+   "id": "c028",
+   "rank_of_gold": 122,
+   "top3": [
+    "6502-m18",
+    "mesafeli-sozlesmeler-yonetmeligi-m9",
+    "mesafeli-sozlesmeler-yonetmeligi-m15"
+   ]
+  },
+  {
+   "id": "c029",
+   "rank_of_gold": 23,
+   "top3": [
+    "6502-m7",
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "6502-m51"
+   ]
+  },
+  {
+   "id": "c030",
+   "rank_of_gold": 1,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m12",
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "6563-m9"
+   ]
+  },
+  {
+   "id": "c031",
+   "rank_of_gold": 3,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m6",
+    "6502-m23",
+    "mesafeli-sozlesmeler-yonetmeligi-m5"
+   ]
+  },
+  {
+   "id": "c032",
+   "rank_of_gold": 2,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "mesafeli-sozlesmeler-yonetmeligi-m12",
+    "6098-m255"
+   ]
+  },
+  {
+   "id": "c033",
+   "rank_of_gold": 11,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m13",
+    "yenilenmis-urunler-yonetmeligi-m12",
+    "6502-m18"
+   ]
+  },
+  {
+   "id": "c034",
+   "rank_of_gold": 8,
+   "top3": [
+    "6502-m51",
+    "6098-m227",
+    "6098-m228"
+   ]
+  },
+  {
+   "id": "c035",
+   "rank_of_gold": 20,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m17",
+    "satis-sonrasi-hizmetler-yonetmeligi-m14",
+    "6098-m219"
+   ]
+  },
+  {
+   "id": "c036",
+   "rank_of_gold": 13,
+   "top3": [
+    "6098-m237",
+    "6502-m47",
+    "6098-m252"
+   ]
+  },
+  {
+   "id": "c037",
+   "rank_of_gold": 1,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m19",
+    "6502-m15",
+    "6502-m20"
+   ]
+  },
+  {
+   "id": "c038",
+   "rank_of_gold": 1,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m18",
+    "6502-m68",
+    "6502-m15"
+   ]
+  },
+  {
+   "id": "c040",
+   "rank_of_gold": 13,
+   "top3": [
+    "6502-m29",
+    "6502-m51",
+    "6563-m9"
+   ]
+  },
+  {
+   "id": "c041",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m7",
+    "6098-m213",
+    "6098-m252"
+   ]
+  },
+  {
+   "id": "c042",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m54",
+    "6502-m6",
+    "6502-m77"
+   ]
+  },
+  {
+   "id": "c043",
+   "rank_of_gold": 3,
+   "top3": [
+    "6098-m281",
+    "6502-m77",
+    "6502-m52"
+   ]
+  },
+  {
+   "id": "c044",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m52",
+    "6098-m281",
+    "satis-sonrasi-hizmetler-yonetmeligi-m8"
+   ]
+  },
+  {
+   "id": "c045",
+   "rank_of_gold": 61,
+   "top3": [
+    "6098-m259",
+    "6098-m227",
+    "6098-m266"
+   ]
+  },
+  {
+   "id": "c046",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m50",
+    "6502-m77",
+    "6098-m237"
+   ]
+  },
+  {
+   "id": "c047",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m51",
+    "6502-m50",
+    "6502-m11"
+   ]
+  },
+  {
+   "id": "c048",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m44",
+    "6502-m12",
+    "6098-m245"
+   ]
+  },
+  {
+   "id": "c049",
+   "rank_of_gold": 3,
+   "top3": [
+    "6502-m37",
+    "6502-m27",
+    "6502-m20"
+   ]
+  },
+  {
+   "id": "c050",
+   "rank_of_gold": 26,
+   "top3": [
+    "6502-m39",
+    "6502-m31",
+    "6502-m38"
+   ]
+  },
+  {
+   "id": "c051",
+   "rank_of_gold": 24,
+   "top3": [
+    "6502-m37",
+    "6502-m27",
+    "6502-m26"
+   ]
+  },
+  {
+   "id": "c052",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m38",
+    "6502-m35",
+    "6502-m42"
+   ]
+  },
+  {
+   "id": "c053",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m33",
+    "6502-m23",
+    "6502-m35"
+   ]
+  },
+  {
+   "id": "c054",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m26",
+    "6502-m36",
+    "6502-m25"
+   ]
+  },
+  {
+   "id": "c055",
+   "rank_of_gold": 2,
+   "top3": [
+    "6502-m44",
+    "6502-m41",
+    "6502-m40"
+   ]
+  },
+  {
+   "id": "c056",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m17",
+    "6502-m5",
+    "6098-m253"
+   ]
+  },
+  {
+   "id": "c057",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m14",
+    "6502-m54",
+    "6502-m53"
+   ]
+  },
+  {
+   "id": "c058",
+   "rank_of_gold": 2,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m27",
+    "ticari-reklam-yonetmeligi-m23/a",
+    "ticari-reklam-yonetmeligi-m11"
+   ]
+  },
+  {
+   "id": "c059",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m15",
+    "ticari-reklam-yonetmeligi-m23/a",
+    "6502-m53"
+   ]
+  },
+  {
+   "id": "c060",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m28/b",
+    "6563-m9",
+    "ticari-reklam-yonetmeligi-m10"
+   ]
+  },
+  {
+   "id": "c061",
+   "rank_of_gold": 26,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m24/a",
+    "ticari-reklam-yonetmeligi-m14",
+    "ticari-reklam-yonetmeligi-m4"
+   ]
+  },
+  {
+   "id": "c062",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m24/a",
+    "ticari-reklam-yonetmeligi-m24",
+    "6502-m79"
+   ]
+  },
+  {
+   "id": "c063",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m8",
+    "ticari-reklam-yonetmeligi-m7",
+    "ticari-reklam-yonetmeligi-m12"
+   ]
+  },
+  {
+   "id": "c064",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m17",
+    "ticari-reklam-yonetmeligi-m7",
+    "ticari-reklam-yonetmeligi-m29"
+   ]
+  },
+  {
+   "id": "c065",
+   "rank_of_gold": 4,
+   "top3": [
+    "6502-m77",
+    "ticari-reklam-yonetmeligi-m24",
+    "6502-m63"
+   ]
+  },
+  {
+   "id": "c066",
+   "rank_of_gold": 1,
+   "top3": [
+    "6563-m6",
+    "ticari-reklam-yonetmeligi-m23/a",
+    "mesafeli-sozlesmeler-yonetmeligi-m8"
+   ]
+  },
+  {
+   "id": "c067",
+   "rank_of_gold": 3,
+   "top3": [
+    "6502-m6",
+    "6502-m77",
+    "6563-m8"
+   ]
+  },
+  {
+   "id": "c068",
+   "rank_of_gold": 1,
+   "top3": [
+    "6563-m4",
+    "6563-m6",
+    "mesafeli-sozlesmeler-yonetmeligi-m6"
+   ]
+  },
+  {
+   "id": "c069",
+   "rank_of_gold": 5,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m28/c",
+    "ticari-reklam-yonetmeligi-m28/b",
+    "mesafeli-sozlesmeler-yonetmeligi-m4"
+   ]
+  },
+  {
+   "id": "c070",
+   "rank_of_gold": 1,
+   "top3": [
+    "6563-ekmadde4",
+    "6563-geçicimadde2",
+    "6563-ekmadde2"
+   ]
+  },
+  {
+   "id": "c071",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m68",
+    "6502-m70",
+    "6502-m66"
+   ]
+  },
+  {
+   "id": "c072",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m70",
+    "6502-m68",
+    "6502-m73"
+   ]
+  },
+  {
+   "id": "c073",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m73/a",
+    "6502-geçicimadde2",
+    "6502-m73"
+   ]
+  },
+  {
+   "id": "c074",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m77",
+    "ticari-reklam-yonetmeligi-m32",
+    "ticari-reklam-yonetmeligi-m11"
+   ]
+  },
+  {
+   "id": "c075",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m80",
+    "6502-m77",
+    "6502-m47/a"
+   ]
+  },
+  {
+   "id": "c076",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m79",
+    "ticari-reklam-yonetmeligi-m24/a",
+    "ticari-reklam-yonetmeligi-m24"
+   ]
+  },
+  {
+   "id": "c077",
+   "rank_of_gold": 1,
+   "top3": [
+    "yenilenmis-urunler-yonetmeligi-m12",
+    "mesafeli-sozlesmeler-yonetmeligi-m13",
+    "yenilenmis-urunler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "c078",
+   "rank_of_gold": 1,
+   "top3": [
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "6502-m57/a",
+    "yenilenmis-urunler-yonetmeligi-m7"
+   ]
+  },
+  {
+   "id": "c079",
+   "rank_of_gold": 4,
+   "top3": [
+    "6502-m57/a",
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "yenilenmis-urunler-yonetmeligi-m16"
+   ]
+  },
+  {
+   "id": "c080",
+   "rank_of_gold": 2,
+   "top3": [
+    "yenilenmis-urunler-yonetmeligi-m6",
+    "yenilenmis-urunler-yonetmeligi-m5",
+    "yenilenmis-urunler-yonetmeligi-geçicimadde1"
+   ]
+  },
+  {
+   "id": "n001",
+   "rank_of_gold": 5,
+   "top3": [
+    "6098-m227",
+    "6098-m228",
+    "6098-m229"
+   ]
+  },
+  {
+   "id": "n002",
+   "rank_of_gold": 17,
+   "top3": [
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "satis-sonrasi-hizmetler-yonetmeligi-m13",
+    "6098-m228"
+   ]
+  },
+  {
+   "id": "n003",
+   "rank_of_gold": 4,
+   "top3": [
+    "6502-m51",
+    "6098-m227",
+    "6098-m228"
+   ]
+  },
+  {
+   "id": "n004",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m11",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "6502-m58"
+   ]
+  },
+  {
+   "id": "n005",
+   "rank_of_gold": 2,
+   "top3": [
+    "6098-m227",
+    "6502-m11",
+    "6098-m218"
+   ]
+  },
+  {
+   "id": "n006",
+   "rank_of_gold": 2,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m9",
+    "6502-m11",
+    "6098-m227"
+   ]
+  },
+  {
+   "id": "n008",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m11",
+    "garanti-belgesi-yonetmeligi-m9",
+    "6098-m227"
+   ]
+  },
+  {
+   "id": "n009",
+   "rank_of_gold": 1,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m11",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "garanti-belgesi-yonetmeligi-m9"
+   ]
+  },
+  {
+   "id": "n010",
+   "rank_of_gold": 3,
+   "top3": [
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "6502-m10",
+    "6502-m11"
+   ]
+  },
+  {
+   "id": "n011",
+   "rank_of_gold": 11,
+   "top3": [
+    "6502-m74",
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "garanti-belgesi-yonetmeligi-m11"
+   ]
+  },
+  {
+   "id": "n012",
+   "rank_of_gold": 3,
+   "top3": [
+    "6502-m51",
+    "6098-m255",
+    "6502-m11"
+   ]
+  },
+  {
+   "id": "n013",
+   "rank_of_gold": 2,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m4",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "6502-m11"
+   ]
+  },
+  {
+   "id": "n014",
+   "rank_of_gold": 1,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m9",
+    "garanti-belgesi-yonetmeligi-m8",
+    "6098-m227"
+   ]
+  },
+  {
+   "id": "n015",
+   "rank_of_gold": 5,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m9",
+    "garanti-belgesi-yonetmeligi-m8",
+    "garanti-belgesi-yonetmeligi-m7"
+   ]
+  },
+  {
+   "id": "n016",
+   "rank_of_gold": 5,
+   "top3": [
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "satis-sonrasi-hizmetler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "n017",
+   "rank_of_gold": 1,
+   "top3": [
+    "garanti-belgesi-yonetmeligi-m9",
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "yenilenmis-urunler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "n018",
+   "rank_of_gold": 15,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m13",
+    "6502-m58",
+    "6502-m57/a"
+   ]
+  },
+  {
+   "id": "n019",
+   "rank_of_gold": 4,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "6502-m58"
+   ]
+  },
+  {
+   "id": "n020",
+   "rank_of_gold": 6,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "garanti-belgesi-yonetmeligi-m9",
+    "6502-m70"
+   ]
+  },
+  {
+   "id": "n021",
+   "rank_of_gold": 3,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "6502-m58",
+    "garanti-belgesi-yonetmeligi-m6"
+   ]
+  },
+  {
+   "id": "n022",
+   "rank_of_gold": 6,
+   "top3": [
+    "satis-sonrasi-hizmetler-yonetmeligi-m10",
+    "satis-sonrasi-hizmetler-yonetmeligi-m13",
+    "yenilenmis-urunler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "n023",
+   "rank_of_gold": 17,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m12",
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "6563-m9"
+   ]
+  },
+  {
+   "id": "n024",
+   "rank_of_gold": 67,
+   "top3": [
+    "6098-m226",
+    "6098-m215",
+    "6098-m223"
+   ]
+  },
+  {
+   "id": "n025",
+   "rank_of_gold": 1,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "6098-m228",
+    "6502-m7"
+   ]
+  },
+  {
+   "id": "n026",
+   "rank_of_gold": 3,
+   "top3": [
+    "6098-m255",
+    "mesafeli-sozlesmeler-yonetmeligi-m13",
+    "mesafeli-sozlesmeler-yonetmeligi-m12"
+   ]
+  },
+  {
+   "id": "n027",
+   "rank_of_gold": 2,
+   "top3": [
+    "6098-m255",
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "6098-m266"
+   ]
+  },
+  {
+   "id": "n028",
+   "rank_of_gold": 31,
+   "top3": [
+    "6502-m7",
+    "6563-m8",
+    "6502-m51"
+   ]
+  },
+  {
+   "id": "n029",
+   "rank_of_gold": 82,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m13",
+    "6098-m255",
+    "6502-m11"
+   ]
+  },
+  {
+   "id": "n030",
+   "rank_of_gold": 10,
+   "top3": [
+    "6098-m226",
+    "6502-m7",
+    "6502-m45"
+   ]
+  },
+  {
+   "id": "n031",
+   "rank_of_gold": 84,
+   "top3": [
+    "6502-m11",
+    "6098-m227",
+    "6563-ekmadde1"
+   ]
+  },
+  {
+   "id": "n032",
+   "rank_of_gold": 3,
+   "top3": [
+    "6098-m226",
+    "6098-m214",
+    "mesafeli-sozlesmeler-yonetmeligi-m17"
+   ]
+  },
+  {
+   "id": "n033",
+   "rank_of_gold": 2,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "mesafeli-sozlesmeler-yonetmeligi-m12",
+    "mesafeli-sozlesmeler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "n034",
+   "rank_of_gold": 2,
+   "top3": [
+    "6098-m227",
+    "6502-m11",
+    "garanti-belgesi-yonetmeligi-m9"
+   ]
+  },
+  {
+   "id": "n035",
+   "rank_of_gold": 3,
+   "top3": [
+    "6563-m8",
+    "6098-m255",
+    "mesafeli-sozlesmeler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "n036",
+   "rank_of_gold": 1,
+   "top3": [
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "6098-m255",
+    "6563-m8"
+   ]
+  },
+  {
+   "id": "n037",
+   "rank_of_gold": 12,
+   "top3": [
+    "6563-m12",
+    "6502-m77",
+    "6098-m281"
+   ]
+  },
+  {
+   "id": "n038",
+   "rank_of_gold": 65,
+   "top3": [
+    "6098-m217",
+    "satis-sonrasi-hizmetler-yonetmeligi-m8",
+    "6098-m227"
+   ]
+  },
+  {
+   "id": "n039",
+   "rank_of_gold": 3,
+   "top3": [
+    "6098-m267",
+    "6098-m270",
+    "6502-m52"
+   ]
+  },
+  {
+   "id": "n040",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m51",
+    "6502-m50",
+    "6502-m45"
+   ]
+  },
+  {
+   "id": "n041",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m50",
+    "6502-m77",
+    "6098-m255"
+   ]
+  },
+  {
+   "id": "n042",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m52",
+    "6563-m8",
+    "6502-m51"
+   ]
+  },
+  {
+   "id": "n043",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m37",
+    "6502-m34",
+    "6502-m77"
+   ]
+  },
+  {
+   "id": "n044",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m44",
+    "6502-m37",
+    "6502-m34"
+   ]
+  },
+  {
+   "id": "n045",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m29",
+    "6502-m38",
+    "6502-m30"
+   ]
+  },
+  {
+   "id": "n046",
+   "rank_of_gold": 11,
+   "top3": [
+    "6098-m258",
+    "6502-m20",
+    "6098-m217"
+   ]
+  },
+  {
+   "id": "n047",
+   "rank_of_gold": 14,
+   "top3": [
+    "6502-m24",
+    "6502-m31",
+    "6502-m30"
+   ]
+  },
+  {
+   "id": "n048",
+   "rank_of_gold": 3,
+   "top3": [
+    "6098-m217",
+    "6098-m255",
+    "6502-m45"
+   ]
+  },
+  {
+   "id": "n049",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m24",
+    "6502-m26",
+    "6502-m31"
+   ]
+  },
+  {
+   "id": "n050",
+   "rank_of_gold": 28,
+   "top3": [
+    "6098-m255",
+    "6098-m231",
+    "6098-m279"
+   ]
+  },
+  {
+   "id": "n051",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m54",
+    "ticari-reklam-yonetmeligi-m13",
+    "6563-ekmadde4"
+   ]
+  },
+  {
+   "id": "n052",
+   "rank_of_gold": 3,
+   "top3": [
+    "6502-m11",
+    "ticari-reklam-yonetmeligi-m28/c",
+    "ticari-reklam-yonetmeligi-m14"
+   ]
+  },
+  {
+   "id": "n053",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m28/b",
+    "ticari-reklam-yonetmeligi-m28/c",
+    "6563-m9"
+   ]
+  },
+  {
+   "id": "n054",
+   "rank_of_gold": 2,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m27",
+    "ticari-reklam-yonetmeligi-m23/a",
+    "ticari-reklam-yonetmeligi-m16"
+   ]
+  },
+  {
+   "id": "n055",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m15",
+    "ticari-reklam-yonetmeligi-m23/a",
+    "6502-m53"
+   ]
+  },
+  {
+   "id": "n056",
+   "rank_of_gold": 1,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m14",
+    "6502-m54",
+    "6502-m53"
+   ]
+  },
+  {
+   "id": "n057",
+   "rank_of_gold": 8,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m14",
+    "6502-m54",
+    "ticari-reklam-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "n058",
+   "rank_of_gold": 19,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m27",
+    "ticari-reklam-yonetmeligi-m28/c",
+    "ticari-reklam-yonetmeligi-m28/b"
+   ]
+  },
+  {
+   "id": "n059",
+   "rank_of_gold": 4,
+   "top3": [
+    "6502-m77",
+    "6502-m63",
+    "ticari-reklam-yonetmeligi-m24/a"
+   ]
+  },
+  {
+   "id": "n060",
+   "rank_of_gold": 1,
+   "top3": [
+    "6563-m8",
+    "6502-m77",
+    "ticari-reklam-yonetmeligi-m28/c"
+   ]
+  },
+  {
+   "id": "n061",
+   "rank_of_gold": 2,
+   "top3": [
+    "6098-m219",
+    "6563-m9",
+    "6098-m216"
+   ]
+  },
+  {
+   "id": "n062",
+   "rank_of_gold": 15,
+   "top3": [
+    "6098-m217",
+    "mesafeli-sozlesmeler-yonetmeligi-m16",
+    "6098-m229"
+   ]
+  },
+  {
+   "id": "n063",
+   "rank_of_gold": 3,
+   "top3": [
+    "ticari-reklam-yonetmeligi-m28/c",
+    "6502-m77",
+    "6563-m8"
+   ]
+  },
+  {
+   "id": "n064",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m68",
+    "6502-m70",
+    "6502-m66"
+   ]
+  },
+  {
+   "id": "n065",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m70",
+    "6502-m71",
+    "6502-m68"
+   ]
+  },
+  {
+   "id": "n066",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m73/a",
+    "6502-m73",
+    "6502-m74"
+   ]
+  },
+  {
+   "id": "n067",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m77",
+    "6502-m78",
+    "6502-m70"
+   ]
+  },
+  {
+   "id": "n068",
+   "rank_of_gold": 1,
+   "top3": [
+    "6502-m70",
+    "6502-m73",
+    "6563-m12"
+   ]
+  },
+  {
+   "id": "n069",
+   "rank_of_gold": 7,
+   "top3": [
+    "6098-m228",
+    "6098-m227",
+    "satis-sonrasi-hizmetler-yonetmeligi-m13"
+   ]
+  },
+  {
+   "id": "n070",
+   "rank_of_gold": 35,
+   "top3": [
+    "6098-m125",
+    "6502-m27",
+    "6502-m37"
+   ]
+  },
+  {
+   "id": "n071",
+   "rank_of_gold": 40,
+   "top3": [
+    "6098-m235",
+    "6098-m229",
+    "6098-m228"
+   ]
+  },
+  {
+   "id": "n072",
+   "rank_of_gold": 6,
+   "top3": [
+    "6098-m266",
+    "6098-m255",
+    "6098-m217"
+   ]
+  },
+  {
+   "id": "n073",
+   "rank_of_gold": 25,
+   "top3": [
+    "6098-m252",
+    "6098-m255",
+    "6098-m259"
+   ]
+  },
+  {
+   "id": "n074",
+   "rank_of_gold": 11,
+   "top3": [
+    "6098-m241",
+    "6098-m217",
+    "6502-m41"
+   ]
+  },
+  {
+   "id": "n075",
+   "rank_of_gold": 4,
+   "top3": [
+    "6098-m213",
+    "6098-m236",
+    "6098-m121"
+   ]
+  },
+  {
+   "id": "n076",
+   "rank_of_gold": 50,
+   "top3": [
+    "6098-m217",
+    "6098-m228",
+    "6563-m12"
+   ]
+  },
+  {
+   "id": "n077",
+   "rank_of_gold": 1,
+   "top3": [
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "6502-m57/a",
+    "garanti-belgesi-yonetmeligi-m6"
+   ]
+  },
+  {
+   "id": "n078",
+   "rank_of_gold": 3,
+   "top3": [
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "6502-m57/a",
+    "yenilenmis-urunler-yonetmeligi-m10"
+   ]
+  },
+  {
+   "id": "n079",
+   "rank_of_gold": 2,
+   "top3": [
+    "6502-m57/a",
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "garanti-belgesi-yonetmeligi-m9"
+   ]
+  },
+  {
+   "id": "n080",
+   "rank_of_gold": 2,
+   "top3": [
+    "6502-m57/a",
+    "yenilenmis-urunler-yonetmeligi-m13",
+    "6502-m12"
+   ]
+  }
+ ]
+}

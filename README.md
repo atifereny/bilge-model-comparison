@@ -40,7 +40,7 @@ Bunlara ek olarak aynı sette 14 embedding modeli daha ölçüldü (toplam 17 si
 **Doğrulamalar.**
 - Metrikler `per_query.jsonl`'den bağımsız yeniden hesaplandı; tüm ölçüm iki kez koşuldu, aynı sonuç.
 - Bilge, model kartındaki sorgu/belge önekleriyle (`encode_query` / `encode_document`) ölçüldü. Öneksiz Recall@1 0.354, yani önek önemli (`ablation_bilge.py`, çıktı `results/ablation_bilge.json`).
-- Gold eksikliği denetimi: sistemlerin ilk sıraya koyup gold'da olmayan 247 maddesi bir LLM tarafından denetlendi (`queries/audit/`): 2'si doğrudan geçerli cevap, 39'u "kısmen", 206'sı hayır. Denetimi bir LLM yaptı, insan değil; yine de eksik gold'un etkisi küçük görünüyordu. **Sonradan yapılan hukukçu ön kontrolü bunu zayıflatıyor:** LLM'in "hayır" dediği 4 sistem birincisinin 3'üne hukukçu "Doğru" dedi (n=4, çok küçük örnek); bkz. [Hukukçu ön doğrulaması](#hukukçu-ön-doğrulaması-tek-hukukçu-50-çift). Eksik gold'un etkisi bu yüzden belirsiz kabul edilmeli.
+- Gold eksikliği denetimi: sistemlerin ilk sıraya koyup gold'da olmayan 247 maddesi bir LLM tarafından denetlendi (ham denetim çıktısı depoda değil): 2'si doğrudan geçerli cevap, 39'u "kısmen", 206'sı hayır. Denetimi bir LLM yaptı, insan değil; yine de eksik gold'un etkisi küçük görünüyordu. **Sonradan yapılan hukukçu ön kontrolü bunu zayıflatıyor:** LLM'in "hayır" dediği 4 sistem birincisinin 3'üne hukukçu "Doğru" dedi (n=4, çok küçük örnek); bkz. [Hukukçu ön doğrulaması](#hukukçu-ön-doğrulaması-tek-hukukçu-50-çift). Eksik gold'un etkisi bu yüzden belirsiz kabul edilmeli.
 - Doğrulayıcıyı sınamak için bilerek yanlış eşleştirilmiş kayıtlar eklendi; hepsi yakalandı.
 
 ## Sonuçlar
@@ -172,7 +172,7 @@ Hipotez: m.15'in 1428 karakterlik istisna listesi tek parça gömülünce her be
 
 ### Hukukçu ön doğrulaması (tek hukukçu, 50 çift)
 
-Tüketici hukuku alanında çalışan bir avukat, 50 (sorgu, madde) çiftini kör olarak işaretledi (Doğru / Kısmen / Yanlış; çiftlerin türü kendisine söylenmedi, sıra karıştırılmıştı). Soru: "bu maddenin bu şikâyetin cevabı olarak gösterilmesi uygun mu?" Çiftler: 20 altın (gold) etiket, 10 tartışmalı (yalnız bir etiketleyicinin seçtiği), 10 sistem birincisi (altın dışı), 5 zor ve 5 kolay negatif kontrol. Kod: `make_lawyer_set.py`, `analyze_lawyer.py`; çiftlerin türünü gösteren anahtar ve ham cevaplar depoya girmez (`validation/`).
+Avukat Beytullah Avlamaz, 50 (sorgu, madde) çiftini kör olarak işaretledi (Doğru / Kısmen / Yanlış; çiftlerin türü kendisine söylenmedi, sıra karıştırılmıştı). Soru: "bu maddenin bu şikâyetin cevabı olarak gösterilmesi uygun mu?" Çiftler: 20 altın (gold) etiket, 10 tartışmalı (yalnız bir etiketleyicinin seçtiği), 10 sistem birincisi (altın dışı), 5 zor ve 5 kolay negatif kontrol. Kod: `make_lawyer_set.py`, `analyze_lawyer.py`; çiftlerin türünü gösteren anahtar ve ham cevaplar depoya girmez (`validation/`).
 
 | Çift türü | n | Doğru | Kısmen | Yanlış |
 |---|---|---|---|---|
@@ -261,6 +261,7 @@ Not: Jina modelleri için `transformers>=5.4` ve `peft`, EmbeddingGemma-2 için 
 
 ## Dizin
 
+- Veri seti Hugging Face'te: https://huggingface.co/datasets/atiferen/bilge-model-comparison
 - `data/corpus.jsonl`: madde/chunk korpusu (`id`, `madde_id`, `kanun`, `madde`, `baslik`, `metin`, `gomme_metni`)
 - `queries/queries.jsonl`: sorgular (`id`, `query`, `generator`, `uslup`, `gold`, `disputed`, `gold_source`)
 - `queries/claude_queries.json`, `queries/claude_labels_for_neon_queries.json`, `queries/neon_labels.json`: etiketleme geçmişi (Claude'un yazdığı sorgular ve taslak etiketleri; Claude'un Neon sorgularına verdiği etiketler; Neon'un 160 sorgu için etiketleri). Gold bunların ortak kesişimidir, bkz. Yöntem
@@ -271,7 +272,8 @@ Not: Jina modelleri için `transformers>=5.4` ve `peft`, EmbeddingGemma-2 için 
 
 ## Lisans ve atıflar
 
-- **Built with Bilge** — https://bilge.gov.tr/license. Bilge-embedding-1B, TÜBİTAK BİLGEM'in `bilge-community-1.0` lisansı altındadır; bu depoda model ağırlıkları dağıtılmaz, Hugging Face'ten indirilir. Bu çalışma TÜBİTAK veya TÜBİTAK BİLGEM tarafından onaylanmış, test edilmiş veya desteklenmemiştir; ölçümler yazarın kendi çalışmasıdır.
+- **Built with Bilge** — https://bilge.gov.tr/license. Bilge-embedding-1B, TÜBİTAK BİLGEM'in `bilge-community-1.0` lisansı altındadır; bu depoda model ağırlıkları dağıtılmaz, Hugging Face'ten indirilir. Bu çalışma TÜBİTAK veya TÜBİTAK BİLGEM tarafından onaylanmamış, test edilmemiş ve desteklenmemiştir; ölçümler yazarın kendi çalışmasıdır.
+- **Hukukçu ön doğrulaması:** Av. Beytullah Avlamaz (50 çift; adı izniyle anılmıştır). Bu katkı, çalışmanın bütününe hukuki onay anlamına gelmez.
 - BGE-M3: `BAAI/bge-m3` (MIT).
 - **Karşılaştırılan diğer modeller** kendi lisanslarına tabidir, ağırlıkları bu depoda dağıtılmaz: MIT (multilingual-e5-large/-base/-small, YTU-CE-Cosmos-Turkish-E5-Large), Apache-2.0 (Qwen3-Embedding-0.6B/-4B, F2LLM-v2-4B, Snowflake-Arctic-Embed-L-v2.0, GTE-multilingual-base, EmbeddingGemma-2, Granite-278M, bge-reranker-v2-m3), **CC-BY-NC-4.0 (Jina-v3, Jina-v5-text-small/-nano; ticari kullanım yok)**. Lisanslar Hugging Face model sayfalarındaki etiketlere göredir (2026-12-12); kullanmadan önce kendiniz doğrulayın.
 - **Mevzuat metinleri:** mevzuat.gov.tr'den alınmıştır. 5846 sayılı FSEK m.31, resmen yayımlanan kanun, yönetmelik, tebliğ ve genelgelerin "çoğaltılması, yayılması, işlenmesi veya herhangi bir suretle bunlardan faydalanmanın" serbest olduğunu söyler (metin resmî PDF'ten okundu, 2026-12-11). mevzuat.gov.tr'nin kendi "Gizlilik, Kullanım ve Telif Hakları bildirimi" okunamadı (siteye bağlantısı yok). Bu depodaki metin, sitenin birleştirilmiş sürümünden dipnotları ayıklanarak üretilmiştir; bağlayıcı metin Resmî Gazete'dir.

@@ -1,4 +1,4 @@
-models/
+/models/
 .venv/
 __pycache__/
 *.pyc
@@ -18,3 +18,5 @@ demo/probe.py
 demo/client_test.py
 # hukukcu dogrulama: anahtar ve cevaplar yayinlanmaz (karar kullanicida)
 validation/
+# yayin taslagi, yerelde kalir
+docs/linkedin_taslak.md

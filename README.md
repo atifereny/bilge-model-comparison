@@ -153,6 +153,18 @@ Süre, aday üretici + reranker'ın uçtan uca ölçümüdür. Reranker yalnız 
 
 - **Reranker bu sette Recall@1'i iyileştirmedi.** BGE-M3 adaylarında 23 sorguyu bozdu, 13'ünü düzeltti; Bilge adaylarında 23 bozdu, 23 düzeltti. Recall@1 farkı BGE-M3'e göre belirsiz (−0.063, GA −0.139 ile +0.013). Bilge adaylarında Recall@5 biraz yükseldi (0.633 → 0.722) ama sorgu süresi yaklaşık 5-6 kat arttı. Nedenini incelemedik.
 
+### Bilge: mevzuat komutu ve güncel sürüm (post-hoc, 2026-12-23)
+
+Bilge'nin model kartında mevzuat araması için örnek bir komut var: `Yönerge: Verilen soruya cevap veren mevzuat maddesini getirin`. Ana ölçümde her model genel arama komutuyla koşulduğu için bu deney ana tabloya girmez; diğer modellere işe özel komut denenmedi. Kod: [`run_bilge_update.py`](run_bilge_update.py), çıktı: `results/bilge_update.json`.
+
+| Bilge sorgu komutu | Recall@1 (sıkı) | Recall@1 (esnek) | Recall@5 (sıkı) | Recall@10 (sıkı) | MRR (sıkı) |
+|---|---|---|---|---|---|
+| Genel (`query`, ana tablo) | 0.392 | 0.430 | 0.633 | 0.772 | 0.512 |
+| Mevzuat komutu | 0.418 | 0.462 | 0.633 | 0.778 | 0.529 |
+
+- **Fark anlamlı değil:** Recall@1'de 7 sorgu düzeldi, 3 sorgu bozuldu (+0.025, %95 GA −0.013 ile +0.063, McNemar p=0.34). Recall@5 değişmedi.
+- **Güncel sürüm aynı sonucu veriyor:** `6bbb99d` ile ölçümde kullanılan `fe3d333`, 158 sorgunun hepsinde birebir aynı madde sıralamasını üretti. Ana tablo güncel sürüm için de geçerli.
+
 ### m.15 bölme deneyi (post-hoc, yalnız 7 sorgu)
 
 Hipotez: m.15'in 1428 karakterlik istisna listesi tek parça gömülünce her bendin anlamı seyreliyor. Deney: listenin 9 bendi (a-ğ), her biri başlık satırı ve "(1) ... cayma hakkını kullanamaz:" giriş cümlesiyle ayrı parça yapıldı; yalnız bu parça yeniden gömüldü, diğer 440 parçanın vektörleri aynı kaldı. Madde sıralamasında bir maddenin en iyi parçası sayılır. `data/corpus.jsonl` değişmedi; kod `M15=1 python run_model.py <anahtar>` (çıktı `results/m15/*.json`). 6 model: BGE-M3, Bilge, e5-large ve sıkı Recall@1'de en yüksek üç model. "Önce" değerleri yayındaki sonuçlarla birebir aynı çıktı.
@@ -249,6 +261,9 @@ hf download BILGEM-AI/Bilge-embedding-1B --revision fe3d333f21dca7dc28d62bffc9d9
 python run_benchmark.py                               # results/ altina yazar
 python analyze.py                                     # guven araliklari, uslup kirilimi
 python ablation_bilge.py                              # Bilge onek ablasyonu -> results/ablation_bilge.json
+# Istege bagli: guncel Bilge surumu ve mevzuat komutu -> results/bilge_update.json
+hf download BILGEM-AI/Bilge-embedding-1B --revision 6bbb99d95649c27e6787f6fb1e54c2d059a3c41c --local-dir models/Bilge-embedding-1B-6bbb99d
+python run_bilge_update.py
 python run_extra.py && python analyze_extra.py        # e5-large, Qwen3-0.6B, reranker, hata analizi
 # Daha genis model karsilastirmasi (modeller Hugging Face'ten iner; HF_HOME ile onbellek yerini secebilirsiniz):
 for k in embeddinggemma-2 gte-multilingual-base f2llm-v2-4b jina-v5-text-small jina-v5-text-nano \
@@ -265,8 +280,8 @@ Not: Jina modelleri için `transformers>=5.4` ve `peft`, EmbeddingGemma-2 için 
 - `data/corpus.jsonl`: madde/chunk korpusu (`id`, `madde_id`, `kanun`, `madde`, `baslik`, `metin`, `gomme_metni`)
 - `queries/queries.jsonl`: sorgular (`id`, `query`, `generator`, `uslup`, `gold`, `disputed`, `gold_source`)
 - `queries/claude_queries.json`, `queries/claude_labels_for_neon_queries.json`, `queries/neon_labels.json`: etiketleme geçmişi (Claude'un yazdığı sorgular ve taslak etiketleri; Claude'un Neon sorgularına verdiği etiketler; Neon'un 160 sorgu için etiketleri). Gold bunların ortak kesişimidir, bkz. Yöntem
-- `results/`: `model_table.png` (17 sistem tablosu görseli, `plot_table.py`), `results.json`, `per_query.jsonl`, `analysis.txt`, `summary.md`, `extra_results.json`, `per_query_extra.jsonl`, `extra_analysis.txt`, `all_models.md`, `ablation_bilge.json`, `revizyon_dogrulama.json`, `recall_at_1.png`, `m15/*.json`, `models/*.json` (model başına sonuç, revizyon ve istem)
-- `build_corpus.py`, `fetch_raw.py`, `verify_*.py`, `run_benchmark.py`, `analyze.py`, `ablation_bilge.py`, `run_extra.py`, `analyze_extra.py`, `run_model.py` (tek model koşucusu; `M15=1` ile m.15 bölme deneyi), `plot_recall.py` (Recall@1 grafiği), `analyze_models.py`, `make_lawyer_set.py` / `analyze_lawyer.py` (hukukçu doğrulama seti ve analizi; çıktılar `validation/` altında, depoya girmez), `plot_table.py` (tablo görseli); hukukçuya form göndermek için `make_fillable_pdf.py`, `read_pdf_answers.py`, `make_mobile_form.py`
+- `results/`: `model_table.png` (17 sistem tablosu görseli, `plot_table.py`), `results.json`, `per_query.jsonl`, `analysis.txt`, `summary.md`, `extra_results.json`, `per_query_extra.jsonl`, `extra_analysis.txt`, `all_models.md`, `ablation_bilge.json`, `bilge_update.json`, `revizyon_dogrulama.json`, `recall_at_1.png`, `m15/*.json`, `models/*.json` (model başına sonuç, revizyon ve istem)
+- `build_corpus.py`, `fetch_raw.py`, `verify_*.py`, `run_benchmark.py`, `analyze.py`, `ablation_bilge.py`, `run_bilge_update.py`, `run_extra.py`, `analyze_extra.py`, `run_model.py` (tek model koşucusu; `M15=1` ile m.15 bölme deneyi), `plot_recall.py` (Recall@1 grafiği), `analyze_models.py`, `make_lawyer_set.py` / `analyze_lawyer.py` (hukukçu doğrulama seti ve analizi; çıktılar `validation/` altında, depoya girmez), `plot_table.py` (tablo görseli); hukukçuya form göndermek için `make_fillable_pdf.py`, `read_pdf_answers.py`, `make_mobile_form.py`
 - `demo/`: `app.py` (Gradio demosu), `test_demo.py` (benchmark ile tutarlılık), `tbk_analysis.py` (TBK analizi)
 - `make_full_review.py`: görsel doğrulama için sayfa görseli + chunk paketi üretir (isteğe bağlı; Gemini çağrısı sizin tarafınızda yapılır)
 
